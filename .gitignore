@@ -1,0 +1,13 @@
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.docx
+metadata.json
+simpelmas_cookies.json
+
+.temp/
+out/
+dist/
+assets/
+notes/
