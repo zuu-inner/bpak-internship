@@ -223,38 +223,38 @@ Berdasarkan _design system_ tersebut, disusun rancangan desain beresolusi tinggi
 #parbreak()
 #figure(
 	caption:  "Desain Antarmuka Halaman Beranda",
-	image("../assets/001-clip.png")
+	kFigPlaceholder("")
 )
 #parbreak()
 Halaman Riset & Pengabdian dirancang untuk menyajikan informasi dua pilar kegiatan LPPM. Halaman ini memuat bagian pengantar, penjelasan mengenai penelitian terapan dan pengabdian kepada masyarakat, alur pengelolaan kegiatan, sorotan riset dan pengabdian unggulan, serta akses cepat beserta unduhan panduan bagi dosen.
 #parbreak()
 #figure(
 	caption:  "Desain Antarmuka Halaman Riset & Pengabdian",
-	image("../assets/002-clip.png")
+	kFigPlaceholder("")
 )
 #parbreak()
 Halaman Prototipe & Produk Inovasi dirancang sebagai galeri hasil inovasi dengan penyaringan dan pengendalian lingkup penelitian, serta informasi tahap kesiapterapan teknologi. Halaman Mitra & Konsorsium dirancang untuk menyajikan skema kolaborasi, direktori mitra terverifikasi, konsorsium riset prioritas, alur pengajuan kemitraan, dan formulir minat kerja sama. Halaman Pengumuman dirancang dengan tata letak dua kolom yang memuat panggilan proposal sebagai sorotan, daftar pengumuman, serta agenda akademik.
 #parbreak()
 #figure(
 	caption:  "Desain Antarmuka Halaman Prototipe & Produk Inovasi",
-	image("../assets/004-clip.png")
+	kFigPlaceholder("")
 )
 #parbreak()
 #figure(
 	caption:  "Desain Antarmuka Halaman Mitra & Konsorsium",
-	image("../assets/005-clip.png")
+	kFigPlaceholder("")
 )
 #parbreak()
 #figure(
 	caption:  "Desain Antarmuka Halaman Pengumuman",
-	image("../assets/006-clip.png")
+	kFigPlaceholder("")
 )
 #parbreak()
 Halaman Detail Riset dan Penelitian dirancang sebagai halaman akses terbuka yang memuat judul, informasi peneliti, abstrak, metrik dampak, serta tautan unduhan dokumen publik. Rancangan halaman detail ini melengkapi daftar riset dan pengabdian dengan informasi yang lebih lengkap bagi pengguna.
 #parbreak()
 #figure(
 	caption:  "Desain Antarmuka Halaman Detail Riset dan Penelitian",
-	image("../assets/007-clip.png")
+	kFigPlaceholder("")
 )
 #parbreak()
 #v(1.5pt)

@@ -2,6 +2,8 @@
 #import "../metadata.typ" : *
 #import "@preview/titleize:0.1.1": *
 
+#let others = metadata.others
+
 #set page(
 	paper: "a4",
 	margin: kMargin,
@@ -110,11 +112,14 @@ LPPM Institut Teknologi PLN merupakan unit yang mendukung pelaksanaan kegiatan p
 #v(4pt)
 Logo merupakan salah satu elemen identitas visual yang digunakan untuk merepresentasikan karakter, identitas, dan citra suatu organisasi. Dalam lingkungan Institut Teknologi PLN (ITPLN), logo berfungsi sebagai identitas institusi yang digunakan dalam berbagai media komunikasi, baik cetak maupun digital. Penggunaan logo secara konsisten bertujuan untuk menjaga keseragaman identitas visual dan membangun citra institusi yang profesional. Institut Teknologi PLN menyediakan panduan identitas visual sebagai acuan dalam penggunaan logo dan merek institusi pada berbagai media (Institut Teknologi PLN, n.d.).
 #parbreak()
-#align(center, figure(
-	caption:  "Logo Institut Teknologi PLN",
-	alt: " Website resmi Institut Teknologi PLN, https://itpln.ac.id/brand-guidelines.html",
-	image(
-	"../assets/brand-guidelines.png", width: 50%)
+#align(center, 
+	figure(
+		caption:  "Logo Institut Teknologi PLN",
+		alt: " Website resmi Institut Teknologi PLN, https://itpln.ac.id/brand-guidelines.html",
+		image(
+		"../../assets/images/brand-itpln.png", 
+		width: 50%
+	)
 ))
 LPPM Institut Teknologi PLN merupakan bagian dari Institut Teknologi PLN sehingga identitas visual institusi induk menjadi acuan yang relevan dalam penyajian identitas organisasi. Dalam konteks perancangan UI/UX website LPPM, penggunaan logo perlu memperhatikan proporsi, warna, ukuran, dan penempatan yang sesuai dengan panduan identitas visual resmi. Penerapan identitas visual secara konsisten pada website dapat membantu menjaga keselarasan tampilan antarmuka dengan identitas institusi serta memberikan pengalaman visual yang lebih profesional kepada pengguna.
 #parbreak()
@@ -141,7 +146,7 @@ Secara umum, lingkup pekerjaan LPPM Institut Teknologi PLN meliputi beberapa bid
 ]
 Melalui lingkup pekerjaan tersebut, LPPM Institut Teknologi PLN berperan dalam mendukung pengembangan kegiatan penelitian dan pengabdian kepada masyarakat secara terarah. Pelaksanaan fungsi tersebut juga memerlukan dukungan pengelolaan informasi yang baik agar berbagai program, hasil penelitian, dan kegiatan pengabdian dapat diketahui serta diakses oleh pihak yang berkepentingan.
 #v(1.5pt)
-=== Portofolio #upper(kOrgLppm + " " + kInstitute)
+=== Portofolio #upper(others.intership-organization.full-name + " " + others.institute.short-name)
 #v(4pt)
 Portofolio LPPM Institut Teknologi PLN mencerminkan kontribusi lembaga dalam mendukung kegiatan penelitian dan pengabdian kepada masyarakat di lingkungan institusi. Portofolio tersebut meliputi pelaksanaan penelitian yang didanai melalui berbagai skema hibah, kegiatan pengabdian kepada masyarakat yang berorientasi pada penerapan teknologi, perolehan Hak Kekayaan Intelektual (HKI), serta penyebarluasan hasil penelitian melalui publikasi ilmiah. Capaian tersebut menunjukkan bahwa LPPM berperan sebagai fasilitator dan penggerak kegiatan ilmiah bagi dosen maupun mahasiswa.
 #parbreak()
@@ -151,12 +156,12 @@ Portofolio kegiatan pengabdian kepada masyarakat diarahkan pada penerapan ilmu p
 #parbreak()
 #figure(
 	caption:  "Portofolio Penelitian dan Publikasi Ilmiah LPPM Institut Teknologi PLN",
-	image("../assets/001-clip.png")
+	kFigPlaceholder("")
 )
 #parbreak()
 #figure(
 	caption:  "Portofolio Pengabdian kepada Masyarakat dan Hilirisasi Hasil Inovasi LPPM Institut Teknologi PLN",
-	image("../assets/002-clip.png")
+	kFigPlaceholder("")
 )
 #parbreak()
 Portofolio yang dimiliki LPPM menjadi salah satu bahan pertimbangan dalam perancangan website. Informasi mengenai penelitian, publikasi, pengabdian, serta hasil inovasi perlu disajikan secara terstruktur agar pengguna dapat memahami cakupan kegiatan LPPM dan menemukan informasi yang dibutuhkan. Oleh karena itu, penyajian portofolio pada website menjadi salah satu aspek yang diperhatikan dalam perancangan UI/UX yang dilakukan pada kegiatan magang ini.

@@ -2,6 +2,9 @@
 #import "../metadata.typ" : *
 #import "@preview/titleize:0.1.1": *
 
+#let institute = metadata.others.institute
+#let intership-organization = metadata.others.intership-organization
+
 #set page(
 	paper: "a4",
 	margin: kMargin,
@@ -80,7 +83,7 @@ Sebagai gambaran umum, tahapan perancangan yang dilakukan ditunjukkan pada gamba
 #parbreak()
 #figure(
 	caption:  "Tahapan Perancangan UI/UX Website LPPM Institut Teknologi PLN",
-	image("/src/internship_report/assets/003-img.png")
+	kFigPlaceholder("")
 )
 #parbreak()
 Langkah-langkah utama yang dilaksanakan selama kegiatan magang adalah sebagai berikut.
@@ -106,10 +109,10 @@ Rencana dan realisasi pelaksanaan tahapan tersebut dijadwalkan dalam rentang wak
 #v(4pt)
 Kegiatan kerja magang dilaksanakan pada instansi berikut.
 #block(inset: (left: 2em))[
-	- *Nama Instansi*: #titlecase(kInstitute) (#upper(kOrgLppm))
+	- *Nama Instansi*: #titlecase(institute.full-name) (#upper(intership-organization.full-name))
 	- *Alamat Instansi*: Jl. Lingkar Luar Barat, Duri Kosambi, Cengkareng, Jakarta Barat 11750
 	- *Unit/Bagian Tempat Magang*: Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM), unit pengelola sistem informasi dan website
-	- *Periode Pelaksanaan*: #kInternshipPeriode
+	- *Periode Pelaksanaan*: #make-longdate(intership-organization.periode.start) - #make-longdate(intership-organization.periode.end)
 ]
 // TODO: Sesuaikan alamat lengkap dan unit kerja dengan data resmi tempat magang.
 #parbreak()
@@ -123,7 +126,7 @@ Pelaksanaan kegiatan magang mencakup bentuk dan bidang kerja, prosedur kerja, ca
 #v(1.5pt)
 === Bentuk dan Bidang Kerja
 #v(4pt)
-Bentuk kerja utama dalam pelaksanaan kegiatan magang ini adalah perancangan _User Interface_ (UI) dan _User Experience_ (UX) website, yang berada pada bidang perancangan pengalaman pengguna dan pengembangan produk digital. Penulis ditempatkan pada #upper(kOrgLppm) #titlecase(kInstitute), khususnya pada unit yang menangani pengelolaan sistem informasi dan website LPPM.
+Bentuk kerja utama dalam pelaksanaan kegiatan magang ini adalah perancangan _User Interface_ (UI) dan _User Experience_ (UX) website, yang berada pada bidang perancangan pengalaman pengguna dan pengembangan produk digital. Penulis ditempatkan pada #upper(intership-organization.full-name) #titlecase(institute.full-name), khususnya pada unit yang menangani pengelolaan sistem informasi dan website LPPM.
 #parbreak()
 Pekerjaan yang dilaksanakan berpusat pada perancangan UI/UX website LPPM Institut Teknologi PLN, mulai dari analisis kondisi website dan kebutuhan pengguna, penyusunan struktur informasi, pembuatan _wireframe_, perancangan desain antarmuka menggunakan Figma, pembuatan prototipe interaktif, hingga evaluasi terhadap rancangan yang dihasilkan. Bidang kerja ini relevan dengan konsentrasi keilmuan Program Studi Teknik Informatika karena melibatkan penerapan pengetahuan pada bidang perancangan antarmuka, interaksi manusia dan komputer, serta perancangan sistem informasi berbasis web.
 #parbreak()
