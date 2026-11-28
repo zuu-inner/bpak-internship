@@ -83,7 +83,7 @@ Sebagai gambaran umum, tahapan perancangan yang dilakukan ditunjukkan pada gamba
 #parbreak()
 #figure(
 	caption:  "Tahapan Perancangan UI/UX Website LPPM Institut Teknologi PLN",
-	kFigPlaceholder("")
+	align(center, image("../../assets/images/lppm-tahapan-perancangan.png", width: 15cm)),
 )
 #parbreak()
 Langkah-langkah utama yang dilaksanakan selama kegiatan magang adalah sebagai berikut.

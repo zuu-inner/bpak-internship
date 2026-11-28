@@ -202,7 +202,7 @@ Mahasiswa melaksanakan kerja magang di Bagian Pengembangan Akademik (BPAK) Insti
 #parbreak()
 #figure(
 	caption:  "Kedudukan Mahasiswa dalam Pelaksanaan Kegiatan Magang",
-	kFigPlaceholder("kedudukan mahasiswa dalam kegiatan magang"),
+	align(center, image("../../assets/images/lppm-kedudukan-mahasiswa.png", width: 14cm)),
 )
 #parbreak()
 

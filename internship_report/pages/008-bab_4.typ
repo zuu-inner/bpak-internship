@@ -138,7 +138,7 @@ Berdasarkan hasil analisis kebutuhan, disusun arsitektur informasi berupa _sitem
 #parbreak()
 #figure(
 	caption:  "Arsitektur Informasi (Sitemap) Website LPPM Institut Teknologi PLN",
-	kFigPlaceholder("sitemap website LPPM"),
+	align(center, image("../../assets/images/lppm-sitemap.png", width: 15cm)),
 )
 #parbreak()
 Pengelompokan halaman tersebut dijelaskan pada tabel berikut.
@@ -222,7 +222,7 @@ Selain palet warna, _design system_ memuat ketentuan tipografi dan ikon. Huruf u
 #parbreak()
 #figure(
 	caption:  "Design System: Warna, Tipografi, dan Komponen Antarmuka",
-	kFigPlaceholder("design system (palet, tipografi, komponen)"),
+	align(center, image("../../assets/images/lppm-design-system.png", width: 15cm)),
 )
 #parbreak()
 Berdasarkan _design system_ tersebut, disusun rancangan desain beresolusi tinggi untuk setiap halaman. Halaman Beranda dirancang dengan bagian pengantar (_hero_) yang memuat judul utama dan bidang pencarian, diikuti oleh ringkasan statistik kegiatan, sorotan inovasi, daftar publikasi terbaru, agenda dan pengumuman, serta jejaring mitra. Rancangan halaman Beranda dapat dilihat pada gambar berikut.
@@ -332,7 +332,7 @@ Rancangan pada dokumen FigCraft disusun sebagai layar beresolusi tinggi yang dil
 #parbreak()
 #figure(
 	caption:  "Rancangan Alur Navigasi Antarhalaman Website LPPM Institut Teknologi PLN",
-	kFigPlaceholder("rancangan alur navigasi antarhalaman"),
+	align(center, image("../../assets/images/lppm-alur-navigasi.png", width: 15cm)),
 )
 #parbreak()
 #v(1.5pt)
