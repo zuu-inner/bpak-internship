@@ -51,13 +51,12 @@
 	})
 ]
 #text(weight: "regular")[
-	Yang telah memberikan petunjuk, saran-saran, serta bimbingannya sehingga laporan kerja magang ini dapat diselesaikan. \
-	Terima kasih yang sama, saya sampaikan kepada: 
-	+	Dekan Fakultas Telematika Energi dan Kepala Program Studi Teknik Informatika, atas dukungan, izin, serta fasilitas akademik yang diberikan selama pelaksanaan kerja magang ini.
-	+	Manajer Bagian Pengembangan Akademik (BPAK) Institut Teknologi PLN beserta jajaran, atas izin dan fasilitas yang diberikan selama pelaksanaan Kerja Magang.
-	+ Seluruh staf Bagian Pengembangan Akademik (BPAK) IT-PLN, atas bimbingan teknis dan kerja sama dalam proyek pengembangan Aplikasi Web Repository Dokumen dengan Content Management System (CMS).
-	+ Seluruh pihak terkait yang telah membantu memberikan data dan dukungan dalam penyelesaian laporan ini.
-	Yang telah mengizinkan untuk melakukan Kerja Magang di #titlecase(others.intership-organization.full-name) #titlecase(others.institute.full-name). \
+	Atas segala petunjuk, arahan, dan bimbingan yang diberikan selama pelaksanaan kerja magang, penulis menyampaikan terima kasih kepada:
+	+	Dekan Fakultas Telematika Energi dan Kepala Program Studi Teknik Informatika, atas dukungan akademik dan administratif yang diberikan.
+	+	Manajer Bagian Pengembangan Akademik (BPAK) Institut Teknologi PLN beserta jajaran, atas kesempatan, izin, dan fasilitas yang diberikan selama pelaksanaan kerja magang.
+	+	Seluruh staf BPAK, atas bimbingan teknis serta kerja sama selama proses perancangan UI/UX website LPPM.
+	+	Seluruh pihak yang telah membantu memberikan data, masukan, dan dukungan dalam penyelesaian laporan ini.
+	Penulis juga menyampaikan terima kasih kepada #titlecase(others.intership-organization.full-name) #titlecase(others.institute.full-name) yang telah mengizinkan pelaksanaan kerja magang. \
 	#v(1fr)
 	#align(right, 
 	grid(

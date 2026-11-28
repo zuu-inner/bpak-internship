@@ -94,10 +94,10 @@ Langkah-langkah utama yang dilaksanakan selama kegiatan magang adalah sebagai be
 		Mengidentifikasi permasalahan antarmuka dan _usability_ yang dihadapi pengguna, merumuskan kebutuhan informasi, serta menyusun gambaran pengguna (_user persona_) sebagai dasar penentuan prioritas perancangan.
 	+ *Tahap Penyusunan Ide dan Struktur (_Ideate_)* \
 		Menyusun struktur informasi (_sitemap_), navigasi, dan alur penggunaan (_user flow_) website, kemudian membuat _wireframe_ sebagai kerangka awal tata letak setiap halaman.
-	+ *Tahap Perancangan dan Prototipe (_Prototype_)* \
-		Merancang desain antarmuka beresolusi tinggi (_high-fidelity_) pada perangkat perancangan Figma, meliputi penyusunan _design system_ (warna, tipografi, ikon, dan komponen antarmuka), perancangan tampilan setiap halaman, serta pembuatan prototipe interaktif.
-	+ *Tahap Pengujian (_Test_)* \
-		Melakukan evaluasi terhadap rancangan yang dihasilkan untuk memperoleh gambaran mengenai kemudahan penggunaan, baik melalui peninjauan (_review_) bersama pembimbing maupun pengujian kepada calon pengguna.
+	+ *Tahap Perancangan Layar (_Design_)* \
+		Merancang desain antarmuka beresolusi tinggi (_high-fidelity_) pada perangkat perancangan FigCraft, meliputi penyusunan _design system_ (warna, tipografi, ikon, dan komponen antarmuka), perancangan tampilan setiap halaman, serta penyusunan alur navigasi antar halaman.
+	+ *Tahap Peninjauan (_Review_)* \
+		Melakukan peninjauan (_review_) terhadap rancangan yang dihasilkan, baik melalui pembahasan bersama pembimbing lapangan maupun pemeriksaan alur navigasi pada setiap halaman.
 	+ *Tahap Penyempurnaan dan Dokumentasi* \
 		Menyempurnakan rancangan berdasarkan masukan yang diperoleh, mendokumentasikan aset desain, serta menyusun laporan hasil kegiatan magang. Tahapan ini bersifat iteratif sehingga penyempurnaan dapat dilakukan apabila ditemukan kebutuhan perbaikan pada tahap sebelumnya.
 ]
@@ -109,14 +109,14 @@ Rencana dan realisasi pelaksanaan tahapan tersebut dijadwalkan dalam rentang wak
 #v(4pt)
 Kegiatan kerja magang dilaksanakan pada instansi berikut.
 #block(inset: (left: 2em))[
-	- *Nama Instansi*: #titlecase(institute.full-name) (#upper(intership-organization.full-name))
+	- *Nama Instansi*: #titlecase(institute.full-name)
 	- *Alamat Instansi*: Jl. Lingkar Luar Barat, Duri Kosambi, Cengkareng, Jakarta Barat 11750
-	- *Unit/Bagian Tempat Magang*: Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM), unit pengelola sistem informasi dan website
+	- *Unit/Bagian Tempat Magang*: #titlecase(intership-organization.full-name) (#upper(intership-organization.short-name))
+	- *Proyek*: Perancangan UI/UX Website LPPM Institut Teknologi PLN
 	- *Periode Pelaksanaan*: #make-longdate(intership-organization.periode.start) - #make-longdate(intership-organization.periode.end)
 ]
-// TODO: Sesuaikan alamat lengkap dan unit kerja dengan data resmi tempat magang.
 #parbreak()
-Kegiatan magang dilaksanakan secara terintegrasi dengan kegiatan pengelolaan informasi dan pengembangan sarana digital LPPM. Pelaksanaan kegiatan melibatkan koordinasi dengan Pembimbing Lapangan serta pihak-pihak terkait di lingkungan LPPM untuk memperoleh data dan masukan yang dibutuhkan dalam perancangan.
+Kegiatan magang dilaksanakan di BPAK dengan penugasan perancangan UI/UX website LPPM. Pelaksanaan kegiatan melibatkan koordinasi dengan Pembimbing Lapangan serta pihak-pihak terkait untuk memperoleh data dan masukan yang dibutuhkan dalam perancangan.
 
 #v(1.5pt)
 == Pelaksanaan Kegiatan
@@ -126,9 +126,9 @@ Pelaksanaan kegiatan magang mencakup bentuk dan bidang kerja, prosedur kerja, ca
 #v(1.5pt)
 === Bentuk dan Bidang Kerja
 #v(4pt)
-Bentuk kerja utama dalam pelaksanaan kegiatan magang ini adalah perancangan _User Interface_ (UI) dan _User Experience_ (UX) website, yang berada pada bidang perancangan pengalaman pengguna dan pengembangan produk digital. Penulis ditempatkan pada #upper(intership-organization.full-name) #titlecase(institute.full-name), khususnya pada unit yang menangani pengelolaan sistem informasi dan website LPPM.
+Bentuk kerja utama dalam pelaksanaan kegiatan magang ini adalah perancangan _User Interface_ (UI) dan _User Experience_ (UX) website, yang berada pada bidang perancangan pengalaman pengguna dan pengembangan produk digital. Penulis melaksanakan kerja magang di #titlecase(intership-organization.full-name) #titlecase(institute.full-name) dengan penugasan perancangan UI/UX website LPPM.
 #parbreak()
-Pekerjaan yang dilaksanakan berpusat pada perancangan UI/UX website LPPM Institut Teknologi PLN, mulai dari analisis kondisi website dan kebutuhan pengguna, penyusunan struktur informasi, pembuatan _wireframe_, perancangan desain antarmuka menggunakan Figma, pembuatan prototipe interaktif, hingga evaluasi terhadap rancangan yang dihasilkan. Bidang kerja ini relevan dengan konsentrasi keilmuan Program Studi Teknik Informatika karena melibatkan penerapan pengetahuan pada bidang perancangan antarmuka, interaksi manusia dan komputer, serta perancangan sistem informasi berbasis web.
+Pekerjaan yang dilaksanakan berpusat pada perancangan UI/UX website LPPM Institut Teknologi PLN, mulai dari analisis kondisi website dan kebutuhan pengguna, penyusunan struktur informasi, pembuatan _wireframe_, perancangan desain antarmuka menggunakan FigCraft, penyusunan alur navigasi, hingga peninjauan dan penyempurnaan rancangan yang dihasilkan. Bidang kerja ini relevan dengan konsentrasi keilmuan Program Studi Teknik Informatika karena melibatkan penerapan pengetahuan pada bidang perancangan antarmuka, interaksi manusia dan komputer, serta perancangan sistem informasi berbasis web.
 #parbreak()
 Selama pelaksanaan magang, penulis mengikuti ketentuan kerja yang berlaku di lingkungan instansi, meliputi kedisiplinan waktu, etika komunikasi, serta pelaporan berkala kepada Pembimbing Lapangan. Pelaksanaan kegiatan juga menuntut koordinasi dengan pihak yang berkaitan dengan pengelolaan data dan konten website agar rancangan yang dihasilkan sesuai dengan kebutuhan dan ketersediaan informasi.
 #parbreak()
@@ -151,7 +151,7 @@ Prosedur kerja dalam pelaksanaan kegiatan magang ini mengacu pada tahapan _User-
 			[Analisis Kondisi dan Kebutuhan Pengguna],
 			[Memahami kondisi website yang ada serta mengidentifikasi kebutuhan dan permasalahan pengguna.],
 			[Pembimbing Lapangan dan pengelola konten LPPM],
-			[Observasi langsung terhadap website, penelusuran struktur menu dan konten, wawancara dengan pihak terkait, serta pencatatan kebutuhan pengguna.],
+			[Observasi langsung terhadap website, penelusuran struktur menu dan konten, komunikasi informal dengan pembimbing lapangan, serta pencatatan kebutuhan pengguna.],
 			[Perumusan Masalah dan Struktur],
 			[Menentukan prioritas permasalahan antarmuka dan menyusun kerangka informasi yang lebih mudah diakses.],
 			[Pembimbing Lapangan dan pengelola konten LPPM],
@@ -163,11 +163,11 @@ Prosedur kerja dalam pelaksanaan kegiatan magang ini mengacu pada tahapan _User-
 			[Perancangan Desain UI/UX],
 			[Menghasilkan rancangan antarmuka yang informatif, konsisten, dan sesuai identitas institusi.],
 			[Pembimbing Lapangan dan pengelola konten LPPM],
-			[Penyusunan _design system_ dan perancangan desain _high-fidelity_ setiap halaman pada perangkat perancangan Figma.],
-			[Pembuatan Prototipe dan Evaluasi],
+			[Penyusunan _design system_ dan perancangan desain _high-fidelity_ setiap halaman pada perangkat perancangan FigCraft.],
+			[Penyusunan Alur Navigasi dan Peninjauan],
 			[Memvalidasi alur interaksi dan kemudahan penggunaan rancangan.],
-			[Pembimbing Lapangan dan calon pengguna],
-			[Pembuatan prototipe interaktif, pelaksanaan evaluasi _usability_, pencatatan masukan, serta penyempurnaan rancangan.],
+			[Pembimbing Lapangan],
+			[Penyusunan alur navigasi antar halaman, peninjauan (_review_) rancangan bersama pembimbing lapangan, serta penyempurnaan berdasarkan masukan.],
 		)
 	}
 )
@@ -177,37 +177,35 @@ Secara umum, prosedur kerja dilaksanakan melalui koordinasi berkala dengan Pembi
 #v(1.5pt)
 === Log Book Kegiatan
 #v(4pt)
-Selama pelaksanaan kegiatan magang, penulis mencatat kegiatan yang dilakukan dalam bentuk _log book_. _Log book_ tersebut mencatat aktivitas harian maupun mingguan yang berkaitan dengan tahapan perancangan UI/UX website LPPM Institut Teknologi PLN. Ringkasan _log book_ kegiatan disajikan pada tabel berikut.
+Selama pelaksanaan kegiatan magang, kegiatan yang dilakukan dicatat dan direkapitulasi menurut pekan pelaksanaan. Rekapitulasi tersebut mencakup aktivitas yang berkaitan dengan tahapan perancangan UI/UX website LPPM Institut Teknologi PLN. Ringkasan kegiatan disajikan pada tabel berikut.
 #parbreak()
 #figure(
-	caption: "Log Book Kegiatan Perancangan UI/UX Website LPPM Institut Teknologi PLN",
+	caption: "Rekapitulasi Kegiatan Perancangan UI/UX Website LPPM Institut Teknologi PLN",
 	{
 		set text(size: 11pt)
 		table(
-			columns: (0.8cm, 2.5cm, 1fr, 1.7cm),
+			columns: (0.8cm, 2.8cm, 1fr),
 			inset: 4pt,
-			align: (center, left, left, center),
+			align: (center, left, left),
 			table.header(
-				[*No*], [*Tanggal*], [*Kegiatan*], [*Bukti*]
+				[*No*], [*Tanggal*], [*Kegiatan*]
 			),
-			[1], [1 #sym.dash 4 September 2026], [Pengenalan lingkungan kerja, arahan Pembimbing Lapangan, dan observasi awal website LPPM.], [……],
-			[2], [7 #sym.dash 11 September 2026], [Analisis kondisi website yang digunakan serta inventarisasi menu dan konten.], [……],
-			[3], [14 #sym.dash 18 September 2026], [Wawancara pihak terkait, identifikasi kebutuhan pengguna, dan studi pembanding.], [……],
-			[4], [21 #sym.dash 25 September 2026], [Penyusunan _user persona_ dan perumusan permasalahan _usability_.], [……],
-			[5], [28 September #sym.dash 2 Oktober 2026], [Penyusunan arsitektur informasi (_sitemap_) dan alur penggunaan (_user flow_).], [……],
-			[6], [5 #sym.dash 9 Oktober 2026], [Pembuatan _wireframe_ untuk setiap halaman utama website.], [……],
-			[7], [12 #sym.dash 16 Oktober 2026], [Penyusunan _design system_ (warna, tipografi, ikon, dan komponen).], [……],
-			[8], [19 #sym.dash 23 Oktober 2026], [Perancangan desain _high-fidelity_ halaman Beranda dan Riset & Pengabdian.], [……],
-			[9], [26 #sym.dash 30 Oktober 2026], [Perancangan desain halaman Prototipe & Inovasi, Mitra, Pengumuman, dan Detail Riset.], [……],
-			[10], [2 #sym.dash 6 November 2026], [Pembuatan prototipe interaktif dan penyusunan alur navigasi antar halaman.], [……],
-			[11], [9 #sym.dash 13 November 2026], [Pelaksanaan evaluasi _usability_ dan pengumpulan masukan terhadap rancangan.], [……],
-			[12], [16 #sym.dash 20 November 2026], [Penyempurnaan rancangan berdasarkan hasil evaluasi dan masukan pembimbing.], [……],
-			[13], [23 #sym.dash 27 November 2026], [Dokumentasi aset desain dan penyusunan laporan kerja magang.], [……],
+			[1], [1 #sym.dash 4 September 2026], [Pengenalan lingkungan kerja, arahan Pembimbing Lapangan, dan observasi awal website LPPM.],
+			[2], [7 #sym.dash 11 September 2026], [Analisis kondisi website yang digunakan serta inventarisasi menu dan konten.],
+			[3], [14 #sym.dash 18 September 2026], [Komunikasi kebutuhan pengguna dengan pembimbing lapangan, identifikasi kebutuhan pengguna, dan studi pembanding.],
+			[4], [21 #sym.dash 25 September 2026], [Penyusunan _user persona_ dan perumusan permasalahan _usability_.],
+			[5], [28 September #sym.dash 2 Oktober 2026], [Penyusunan arsitektur informasi (_sitemap_) dan alur penggunaan (_user flow_).],
+			[6], [5 #sym.dash 9 Oktober 2026], [Pembuatan _wireframe_ untuk setiap halaman utama website.],
+			[7], [12 #sym.dash 16 Oktober 2026], [Penyusunan _design system_ (warna, tipografi, ikon, dan komponen).],
+			[8], [19 #sym.dash 23 Oktober 2026], [Perancangan desain _high-fidelity_ halaman Beranda dan Riset & Pengabdian.],
+			[9], [26 #sym.dash 30 Oktober 2026], [Perancangan desain halaman Prototipe & Inovasi, Mitra, Pengumuman, dan Detail Riset.],
+			[10], [2 #sym.dash 6 November 2026], [Penyusunan alur navigasi antar halaman dan perapian rancangan layar.],
+			[11], [9 #sym.dash 13 November 2026], [Pelaksanaan evaluasi _usability_ dan pengumpulan masukan terhadap rancangan.],
+			[12], [16 #sym.dash 20 November 2026], [Penyempurnaan rancangan berdasarkan hasil evaluasi dan masukan pembimbing.],
+			[13], [23 #sym.dash 27 November 2026], [Dokumentasi aset desain dan penyusunan laporan kerja magang.],
 		)
 	}
 )
-// TODO: Ganti isi tabel log book di atas dengan catatan kegiatan resmi (tanggal,
-// uraian, dan bukti dokumen) sesuai log book yang telah diisi selama magang.
 #parbreak()
 #v(1.5pt)
 === Kendala dan Solusi
@@ -217,11 +215,11 @@ Pelaksanaan kegiatan magang tidak terlepas dari berbagai kendala, baik yang bers
 	+ *Ketersediaan dan Keragaman Data Konten* \
 		Website LPPM memuat beragam jenis informasi, seperti data penelitian, pengabdian kepada masyarakat, publikasi, dan informasi program, yang tersebar pada berbagai sumber. Kondisi tersebut menyulitkan penyusunan struktur informasi yang konsisten. Upaya penyelesaian yang dilakukan adalah menginventarisasi jenis konten dan menyusun pengelompokan informasi berdasarkan kebutuhan pengguna, sehingga setiap halaman memiliki cakupan informasi yang jelas.
 	+ *Keterbatasan Referensi Perilaku Pengguna* \
-		Pada tahap awal, belum tersedia data perilaku pengguna yang terdokumentasi, sehingga kebutuhan pengguna perlu disusun berdasarkan hasil observasi dan wawancara. Solusi yang dilakukan adalah memanfaatkan studi pembanding terhadap website lembaga sejenis serta menyusun _user persona_ sebagai dasar pengambilan keputusan perancangan.
+		Pada tahap awal, belum tersedia data perilaku pengguna yang terdokumentasi, sehingga kebutuhan pengguna perlu disusun berdasarkan hasil observasi website dan komunikasi informal dengan pembimbing lapangan. Solusi yang dilakukan adalah memanfaatkan studi pembanding terhadap website lembaga sejenis serta menyusun _user persona_ sebagai dasar pengambilan keputusan perancangan.
 	+ *Konsistensi Tampilan Antar Halaman* \
 		Jumlah halaman yang cukup banyak berpotensi menimbulkan ketidakkonsistenan pada elemen antarmuka. Untuk mengatasi hal tersebut, disusun _design system_ berisi pedoman warna, tipografi, dan komponen antarmuka yang digunakan secara berulang, sehingga tampilan antar halaman tetap konsisten.
 	+ *Penyesuaian dengan Identitas Visual Institusi* \
 		Rancangan perlu selaras dengan identitas visual Institut Teknologi PLN. Upaya yang dilakukan adalah menggunakan logo dan prinsip identitas visual institusi secara konsisten serta menyesuaikan pemilihan warna dan tipografi dengan karakter visual institusi.
 	+ *Keterbatasan Tahap Implementasi* \
-		Kegiatan magang berfokus pada tahap analisis dan perancangan UI/UX, sedangkan implementasi sistem secara menyeluruh berada di luar lingkup kegiatan. Untuk menjaga keberlanjutan, rancangan disusun dalam bentuk aset desain dan prototipe interaktif yang dapat dijadikan acuan pada tahap pengembangan selanjutnya.
+		Kegiatan magang berfokus pada tahap analisis dan perancangan UI/UX, sedangkan implementasi sistem secara menyeluruh berada di luar lingkup kegiatan. Untuk menjaga keberlanjutan, rancangan disusun dalam bentuk aset desain layar dan rancangan alur navigasi yang dapat dijadikan acuan pada tahap pengembangan selanjutnya.
 ]

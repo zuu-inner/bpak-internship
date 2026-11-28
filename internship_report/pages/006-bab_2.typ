@@ -66,7 +66,9 @@
 )
 
 #v(1.5pt)
-== Sejarah Singkat Organisasi
+Kegiatan kerja magang dilaksanakan di Bagian Pengembangan Akademik (BPAK) Institut Teknologi PLN. Penugasan yang dijalankan selama magang adalah perancangan UI/UX website Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM). Dengan demikian, bab ini menjelaskan BPAK sebagai unit tempat pelaksanaan magang serta LPPM sebagai organisasi yang menjadi objek perancangan.
+#v(1.5pt)
+== Sejarah Singkat LPPM
 #v(4pt)
 Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM) merupakan salah satu unit di lingkungan Institut Teknologi PLN (ITPLN) yang berperan dalam mendukung pelaksanaan Tridharma Perguruan Tinggi, khususnya pada bidang penelitian dan pengabdian kepada masyarakat. Keberadaan LPPM menjadi bagian penting dalam mendorong pengembangan ilmu pengetahuan dan teknologi, meningkatkan kualitas penelitian dosen, serta mengimplementasikan hasil penelitian untuk memberikan manfaat bagi masyarakat. @itpln:priyaningrum_sistem_2016
 #parbreak()
@@ -80,7 +82,7 @@ Dalam pelaksanaan tugasnya, LPPM Institut Teknologi PLN juga didukung oleh penge
 #parbreak()
 Sejalan dengan perkembangan teknologi informasi, pengelolaan website LPPM perlu memperhatikan aspek kemudahan penggunaan, kejelasan navigasi, dan keteraturan penyajian informasi. Oleh karena itu, perancangan UI/UX website LPPM Institut Teknologi PLN menjadi salah satu upaya yang dapat dilakukan untuk mendukung penyampaian informasi secara lebih efektif dan meningkatkan pengalaman pengguna dalam mengakses layanan informasi digital.
 #v(1.5pt)
-== Profil Umum Organisasi
+== Profil Umum LPPM
 #v(4pt)
 Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM) merupakan unit organisasi di lingkungan Institut Teknologi PLN (ITPLN) yang berperan dalam mendukung pelaksanaan Tridharma Perguruan Tinggi, khususnya pada bidang penelitian dan pengabdian kepada masyarakat. LPPM menjadi salah satu unsur pendukung pengembangan ilmu pengetahuan dan teknologi melalui kegiatan penelitian, pelaksanaan program pengabdian kepada masyarakat, serta pengembangan dan penyebarluasan hasil penelitian. Keberadaan LPPM tercantum dalam struktur organisasi Institut Teknologi PLN sebagai salah satu unit yang mendukung pelaksanaan kegiatan akademik dan pengembangan institusi @itpln:struktur_organisasi. 
 #parbreak()
@@ -146,7 +148,7 @@ Secara umum, lingkup pekerjaan LPPM Institut Teknologi PLN meliputi beberapa bid
 ]
 Melalui lingkup pekerjaan tersebut, LPPM Institut Teknologi PLN berperan dalam mendukung pengembangan kegiatan penelitian dan pengabdian kepada masyarakat secara terarah. Pelaksanaan fungsi tersebut juga memerlukan dukungan pengelolaan informasi yang baik agar berbagai program, hasil penelitian, dan kegiatan pengabdian dapat diketahui serta diakses oleh pihak yang berkepentingan.
 #v(1.5pt)
-=== Portofolio #upper(others.intership-organization.full-name + " " + others.institute.short-name)
+=== Portofolio LPPM
 #v(4pt)
 Portofolio LPPM Institut Teknologi PLN mencerminkan kontribusi lembaga dalam mendukung kegiatan penelitian dan pengabdian kepada masyarakat di lingkungan institusi. Portofolio tersebut meliputi pelaksanaan penelitian yang didanai melalui berbagai skema hibah, kegiatan pengabdian kepada masyarakat yang berorientasi pada penerapan teknologi, perolehan Hak Kekayaan Intelektual (HKI), serta penyebarluasan hasil penelitian melalui publikasi ilmiah. Capaian tersebut menunjukkan bahwa LPPM berperan sebagai fasilitator dan penggerak kegiatan ilmiah bagi dosen maupun mahasiswa.
 #parbreak()
@@ -169,7 +171,7 @@ Portofolio yang dimiliki LPPM menjadi salah satu bahan pertimbangan dalam peranc
 #v(1.5pt)
 == Struktur Organisasi
 #v(4pt)
-Struktur organisasi merupakan kerangka formal yang menggambarkan kedudukan, tugas, dan hubungan kerja antar unit dalam suatu organisasi. Pada bagian ini diuraikan struktur organisasi Institut Teknologi PLN secara umum, struktur organisasi LPPM sebagai unit tempat pelaksanaan kegiatan magang, serta posisi mahasiswa dalam struktur tersebut. Uraian ini bertujuan memberikan gambaran mengenai konteks kelembagaan yang melatarbelakangi perancangan UI/UX website LPPM Institut Teknologi PLN.
+Struktur organisasi merupakan kerangka formal yang menggambarkan kedudukan, tugas, dan hubungan kerja antar unit dalam suatu organisasi. Pada bagian ini diuraikan struktur organisasi Institut Teknologi PLN secara umum, struktur organisasi LPPM sebagai objek perancangan, serta kedudukan mahasiswa dalam pelaksanaan kegiatan magang. Uraian ini bertujuan memberikan gambaran mengenai konteks kelembagaan yang melatarbelakangi perancangan UI/UX website LPPM Institut Teknologi PLN.
 #parbreak()
 #v(1.5pt)
 === Struktur Organisasi Institut Teknologi PLN
@@ -186,7 +188,7 @@ Institut Teknologi PLN merupakan perguruan tinggi yang dipimpin oleh Rektor dan 
 #v(4pt)
 LPPM Institut Teknologi PLN dipimpin oleh seorang Ketua LPPM yang bertanggung jawab atas penyelenggaraan kegiatan penelitian dan pengabdian kepada masyarakat. Dalam melaksanakan tugasnya, Ketua LPPM dibantu oleh seorang Sekretaris serta beberapa unsur pengelola yang menangani bidang penelitian, pengabdian kepada masyarakat, Hak Kekayaan Intelektual (HKI) dan inkubasi, serta publikasi dan penerbitan. Selain itu, terdapat staf administrasi yang mendukung kelancaran operasional kegiatan LPPM.
 #parbreak()
-Untuk menunjang penyampaian informasi dan layanan digital, LPPM memiliki pengelola sistem informasi dan website yang bertanggung jawab atas pengelolaan serta pengembangan sarana informasi digital LPPM. Unit inilah yang menjadi tempat pelaksanaan kegiatan magang dalam perancangan UI/UX website LPPM Institut Teknologi PLN. Susunan unit kerja tersebut dapat dilihat pada gambar berikut.
+Untuk menunjang penyampaian informasi dan layanan digital, LPPM memiliki pengelola sistem informasi dan website yang bertanggung jawab atas pengelolaan serta pengembangan sarana informasi digital LPPM. Website yang dikelola unit tersebut menjadi objek perancangan dalam kegiatan magang ini. Susunan unit kerja tersebut dapat dilihat pada gambar berikut.
 #parbreak()
 #figure(
 	caption:  "Struktur Organisasi Unit Kerja LPPM Institut Teknologi PLN",
@@ -194,13 +196,13 @@ Untuk menunjang penyampaian informasi dan layanan digital, LPPM memiliki pengelo
 )
 #parbreak()
 #v(1.5pt)
-=== Posisi Mahasiswa dalam Struktur
+=== Kedudukan Mahasiswa dalam Kegiatan Magang
 #v(4pt)
-Mahasiswa ditempatkan pada unit pengelola sistem informasi dan website di lingkungan LPPM Institut Teknologi PLN. Penempatan tersebut berkaitan langsung dengan proyek perancangan UI/UX website LPPM, sehingga mahasiswa memperoleh kesempatan untuk menerapkan pengetahuan di bidang perancangan antarmuka dan pengalaman pengguna pada lingkungan kerja yang nyata. Dalam pelaksanaannya, mahasiswa diarahkan dan dibimbing oleh Pembimbing Lapangan yang memberikan arahan teknis serta mengawasi jalannya kegiatan.
+Mahasiswa melaksanakan kerja magang di Bagian Pengembangan Akademik (BPAK) Institut Teknologi PLN dan tidak menduduki posisi struktural pada unit tersebut. Pelaksanaan tugas dikoordinasikan oleh Pembimbing Lapangan, dengan lingkup pekerjaan utama berupa perancangan UI/UX website LPPM. Melalui penugasan tersebut, mahasiswa memperoleh kesempatan untuk menerapkan pengetahuan di bidang perancangan antarmuka dan pengalaman pengguna pada lingkungan kerja yang nyata.
 #parbreak()
 #figure(
-	caption:  "Posisi Mahasiswa dalam Struktur Organisasi LPPM Institut Teknologi PLN",
-	kFigPlaceholder("posisi mahasiswa dalam struktur organisasi"),
+	caption:  "Kedudukan Mahasiswa dalam Pelaksanaan Kegiatan Magang",
+	kFigPlaceholder("kedudukan mahasiswa dalam kegiatan magang"),
 )
 #parbreak()
 
@@ -223,14 +225,14 @@ Secara umum, unit kerja LPPM Institut Teknologi PLN menjalankan fungsi-fungsi ya
 	+ *Pengelolaan Publikasi dan Penerbitan* \
 		Bertanggung jawab dalam mendukung penyebarluasan hasil penelitian melalui publikasi ilmiah serta pengelolaan penerbitan yang berkaitan dengan karya ilmiah.
 	+ *Pengelolaan Sistem Informasi dan Website* \
-		Bertanggung jawab dalam pengelolaan dan pengembangan sarana informasi digital LPPM, termasuk website resmi LPPM, penyajian konten informasi, serta integrasi data yang berkaitan dengan kegiatan penelitian dan pengabdian kepada masyarakat. Unit inilah yang menjadi tempat penempatan mahasiswa selama kegiatan magang.
+		Bertanggung jawab dalam pengelolaan dan pengembangan sarana informasi digital LPPM, termasuk website resmi LPPM, penyajian konten informasi, serta integrasi data yang berkaitan dengan kegiatan penelitian dan pengabdian kepada masyarakat. Website yang dikelola unit tersebut menjadi objek perancangan dalam kegiatan magang.
 ]
 Uraian tugas tersebut menunjukkan bahwa pengelolaan informasi digital merupakan salah satu fungsi penting dalam mendukung penyampaian informasi LPPM kepada sivitas akademika dan masyarakat umum. Oleh karena itu, kualitas tampilan dan kemudahan penggunaan website menjadi bagian yang perlu diperhatikan.
 #parbreak()
 #v(1.5pt)
 === Posisi dan Tugas Mahasiswa
 #v(4pt)
-Mahasiswa ditempatkan pada unit pengelola sistem informasi dan website LPPM dengan posisi sebagai perancang antarmuka dan pengalaman pengguna (UI/UX _Designer_). Pada posisi tersebut, mahasiswa bertanggung jawab merancang tampilan website LPPM Institut Teknologi PLN yang lebih terstruktur, konsisten, dan berorientasi pada kebutuhan pengguna. Adapun tugas dan tanggung jawab mahasiswa selama kegiatan magang meliputi:
+Mahasiswa melaksanakan kerja magang di Bagian Pengembangan Akademik (BPAK) dengan penugasan sebagai perancang antarmuka dan pengalaman pengguna (UI/UX _Designer_) untuk website LPPM. Pada posisi tersebut, mahasiswa bertanggung jawab merancang tampilan website LPPM Institut Teknologi PLN yang lebih terstruktur, konsisten, dan berorientasi pada kebutuhan pengguna. Adapun tugas dan tanggung jawab mahasiswa selama kegiatan magang meliputi:
 #block(inset: (left: 2em))[
 	+ *Analisis Kondisi dan Kebutuhan* \
 		Melakukan observasi terhadap website LPPM yang sedang digunakan serta mengidentifikasi kebutuhan pengguna dan permasalahan antarmuka yang berpotensi menyulitkan akses informasi.
@@ -239,11 +241,11 @@ Mahasiswa ditempatkan pada unit pengelola sistem informasi dan website LPPM deng
 	+ *Pembuatan Wireframe* \
 		Membuat kerangka tampilan (wireframe) sebagai dasar penyusunan tata letak informasi pada setiap halaman website.
 	+ *Perancangan Desain UI/UX* \
-		Merancang desain antarmuka website menggunakan perangkat perancangan Figma, meliputi tata letak, tipografi, warna, ikon, dan komponen antarmuka yang sesuai dengan identitas visual Institut Teknologi PLN.
-	+ *Pembuatan Prototipe Interaktif* \
-		Mengembangkan prototipe interaktif untuk menggambarkan alur interaksi pengguna pada website.
+		Merancang desain antarmuka website menggunakan perangkat perancangan FigCraft, meliputi tata letak, tipografi, warna, ikon, dan komponen antarmuka yang sesuai dengan identitas visual Institut Teknologi PLN.
+	+ *Penyusunan Alur Navigasi* \
+		Menyusun rancangan alur navigasi antar halaman pada dokumen desain FigCraft, mulai dari halaman Beranda menuju halaman daftar dan halaman detail.
 	+ *Evaluasi Usability* \
-		Melakukan evaluasi terhadap rancangan yang dibuat untuk memperoleh masukan mengenai kemudahan penggunaan serta melakukan penyempurnaan sesuai hasil evaluasi.
+		Melakukan peninjauan (_review_) terhadap rancangan yang dibuat untuk memperoleh masukan mengenai kemudahan penggunaan serta melakukan penyempurnaan sesuai hasil peninjauan.
 	+ *Dokumentasi dan Pendukung Pengembangan* \
 		Mendokumentasikan seluruh proses perancangan dan menyiapkan aset desain yang dapat digunakan sebagai acuan pada tahap implementasi pengembangan website.
 ]

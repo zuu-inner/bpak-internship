@@ -73,7 +73,7 @@ Bagian ini memaparkan konsep teori yang menjadi landasan dalam perancangan UI/UX
 #v(4pt)
 _User Interface_ (UI) merupakan bagian dari sistem yang tampak dan berinteraksi langsung dengan pengguna, meliputi elemen visual seperti tata letak, warna, tipografi, ikon, tombol, serta komponen antarmuka lainnya. UI berperan sebagai jembatan antara pengguna dan sistem, sehingga perancangannya perlu memperhatikan kejelasan, konsistensi, dan kemudahan pemahaman. Sementara itu, _User Experience_ (UX) mencakup keseluruhan pengalaman pengguna ketika berinteraksi dengan produk, mulai dari kemudahan memahami fungsi, kenyamanan penggunaan, hingga tercapainya tujuan pengguna @shneiderman2016designing.
 #parbreak()
-Hubungan antara UI dan UX dapat dipahami melalui pembagian lapisan pengalaman pengguna. Garrett @garrett2011elements menjelaskan bahwa perancangan pengalaman pengguna dapat dipandang sebagai suatu proses yang terdiri atas lima lapisan, yaitu _strategy_ (tujuan dan kebutuhan pengguna), _scope_ (fitur dan konten), _structure_ (struktur informasi dan interaksi), _skeleton_ (kerangka tata letak dan navigasi), serta _surface_ (tampilan visual). Dalam konteks perancangan website LPPM, lapisan-lapisan tersebut diwujudkan mulai dari identifikasi kebutuhan pengguna, penentuan konten, penyusunan struktur informasi, pembuatan _wireframe_, hingga perancangan tampilan visual yang akhirnya diterjemahkan menjadi prototipe.
+Hubungan antara UI dan UX dapat dipahami melalui pembagian lapisan pengalaman pengguna. Garrett @garrett2011elements menjelaskan bahwa perancangan pengalaman pengguna dapat dipandang sebagai suatu proses yang terdiri atas lima lapisan, yaitu _strategy_ (tujuan dan kebutuhan pengguna), _scope_ (fitur dan konten), _structure_ (struktur informasi dan interaksi), _skeleton_ (kerangka tata letak dan navigasi), serta _surface_ (tampilan visual). Dalam konteks perancangan website LPPM, lapisan-lapisan tersebut diwujudkan mulai dari identifikasi kebutuhan pengguna, penentuan konten, penyusunan struktur informasi, pembuatan _wireframe_, hingga perancangan tampilan visual yang akhirnya diterjemahkan menjadi rancangan layar dan pedoman alur navigasi.
 #parbreak()
 #v(1.5pt)
 === Usability dan Prinsip Desain Antarmuka
@@ -94,16 +94,16 @@ Perancangan arsitektur informasi umumnya diwujudkan dalam bentuk _sitemap_ dan a
 #v(1.5pt)
 === Design System dan Perangkat Perancangan
 #v(4pt)
-_Design system_ merupakan kumpulan pedoman dan komponen desain yang digunakan secara konsisten dalam perancangan produk digital. _Design system_ umumnya memuat _design token_ seperti warna, tipografi, dan ukuran jarak, serta komponen antarmuka yang dapat digunakan ulang, misalnya tombol, kartu, dan _badge_. Keberadaan _design system_ membantu menjaga konsistensi tampilan, mempercepat proses perancangan, dan memudahkan penyesuaian apabila terjadi perubahan desain @figma_docs.
+_Design system_ merupakan kumpulan pedoman dan komponen desain yang digunakan secara konsisten dalam perancangan produk digital. _Design system_ umumnya memuat _design token_ seperti warna, tipografi, dan ukuran jarak, serta komponen antarmuka yang dapat digunakan ulang, misalnya tombol, kartu, dan _badge_. Keberadaan _design system_ membantu menjaga konsistensi tampilan, mempercepat proses perancangan, dan memudahkan penyesuaian apabila terjadi perubahan desain.
 #parbreak()
-Perangkat perancangan yang digunakan dalam kegiatan ini adalah Figma, yaitu perangkat perancangan antarmuka berbasis web yang mendukung pembuatan komponen, gaya (_style_), serta tata letak otomatis (_auto layout_). Fitur komponen dan varian memungkinkan perancang membuat elemen antarmuka yang dapat digunakan berulang dengan variasi tertentu, sedangkan fitur prototipe memungkinkan perancang menyusun alur interaksi antar halaman @figma_docs. Selain Figma, perancangan ini menggunakan tipografi _Plus Jakarta Sans_ sebagai huruf utama serta _Material Symbols Outlined_ sebagai ikon antarmuka.
+Perangkat perancangan yang digunakan dalam kegiatan ini adalah FigCraft, yaitu perangkat perancangan antarmuka yang mendukung penyusunan tata letak, tipografi, warna, dan elemen antarmuka secara visual. FigCraft memungkinkan perancang menyusun halaman demi halaman serta mengorganisasi elemen antarmuka dalam satu dokumen kerja. Selain FigCraft, perancangan ini menggunakan tipografi _Plus Jakarta Sans_ sebagai huruf utama, sedangkan ikon antarmuka disusun sebagai elemen vektor.
 #parbreak()
 #v(1.5pt)
 === Metode Evaluasi Usability
 #v(4pt)
 Evaluasi _usability_ dilakukan untuk mengetahui sejauh mana rancangan dapat digunakan sesuai dengan kebutuhan pengguna. Salah satu metode yang umum digunakan adalah pengujian _usability_ (_usability testing_), yaitu pengujian yang melibatkan calon pengguna dalam menyelesaikan serangkaian tugas menggunakan rancangan yang diuji, sementara penguji mengamati dan mencatat kesulitan yang muncul @nielsen1994usability. Metode lain adalah evaluasi heuristik, yaitu peninjauan rancangan berdasarkan seperangkat prinsip _usability_ tanpa harus melibatkan pengguna secara langsung.
 #parbreak()
-Selain kedua metode tersebut, terdapat instrumen pengukuran yang banyak digunakan, yaitu _System Usability Scale_ (SUS). SUS merupakan kuesioner berisi sepuluh pernyataan dengan skala Likert yang digunakan untuk mengukur persepsi pengguna terhadap kemudahan penggunaan suatu sistem. Skor SUS dihitung dan dikonversi ke rentang 0 sampai 100, kemudian diinterpretasikan untuk menilai tingkat penerimaan (_acceptability_) sistem @sauro2016quantifying. Pada kegiatan ini, instrumen SUS digunakan sebagai salah satu alat untuk memperoleh gambaran mengenai kemudahan penggunaan rancangan website.
+Selain kedua metode tersebut, terdapat instrumen pengukuran yang banyak digunakan, yaitu _System Usability Scale_ (SUS). SUS merupakan kuesioner berisi sepuluh pernyataan dengan skala Likert yang digunakan untuk mengukur persepsi pengguna terhadap kemudahan penggunaan suatu sistem. Skor SUS dihitung dan dikonversi ke rentang 0 sampai 100, kemudian diinterpretasikan untuk menilai tingkat penerimaan (_acceptability_) sistem @sauro2016quantifying. Pada kegiatan ini, evaluasi dilakukan melalui peninjauan kualitatif terhadap rancangan bersama pembimbing lapangan, tanpa pengukuran skor SUS maupun pengujian terstruktur kepada calon pengguna.
 #parbreak()
 #v(1.5pt)
 === Konsep Pengembangan Antarmuka Web
@@ -115,7 +115,7 @@ Pendekatan berbasis komponen memiliki keterkaitan dengan konsep _design system_.
 #v(1.5pt)
 == Penerapan
 #v(4pt)
-Bagian ini menjelaskan penerapan konsep teori pada proses perancangan UI/UX website LPPM Institut Teknologi PLN, mulai dari analisis kondisi website dan kebutuhan pengguna, penyusunan arsitektur informasi, pembuatan _wireframe_, perancangan desain antarmuka pada Figma, pembuatan prototipe interaktif, hingga evaluasi dan penyempurnaan rancangan.
+Bagian ini menjelaskan penerapan konsep teori pada proses perancangan UI/UX website LPPM Institut Teknologi PLN, mulai dari analisis kondisi website dan kebutuhan pengguna, penyusunan arsitektur informasi, pembuatan _wireframe_, perancangan desain antarmuka pada FigCraft, penyusunan alur navigasi, hingga peninjauan dan penyempurnaan rancangan.
 #parbreak()
 #v(1.5pt)
 === Analisis Kondisi Website dan Riset Pengguna
@@ -134,7 +134,7 @@ Selain analisis terhadap website, dilakukan identifikasi kebutuhan pengguna terh
 #v(1.5pt)
 === Penyusunan Arsitektur Informasi dan Navigasi
 #v(4pt)
-Berdasarkan hasil analisis kebutuhan, disusun arsitektur informasi berupa _sitemap_ yang menggambarkan struktur halaman website. Struktur tersebut dirancang agar informasi utama dapat diakses dalam sedikit langkah dan dikelompokkan sesuai jenisnya. Halaman-halaman utama yang dirancang meliputi Beranda, Riset & Pengabdian, Prototipe & Produk Inovasi, Mitra & Konsorsium, Pengumuman, serta halaman Detail Riset dan Penelitian. Struktur tersebut disajikan pada gambar berikut.
+Berdasarkan hasil analisis kebutuhan, disusun arsitektur informasi berupa _sitemap_ yang menggambarkan struktur halaman website. Struktur tersebut dirancang agar informasi utama dapat diakses dalam sedikit langkah dan dikelompokkan sesuai jenisnya. Halaman-halaman utama yang dirancang meliputi Beranda, Riset & Pengabdian, Prototipe & Produk Inovasi, Mitra & Konsorsium, Pengumuman, serta halaman Detail Repositori dan Open Access Viewer dan Direktori Riset dan Pengabdian. Struktur tersebut disajikan pada gambar berikut.
 #parbreak()
 #figure(
 	caption:  "Arsitektur Informasi (Sitemap) Website LPPM Institut Teknologi PLN",
@@ -167,9 +167,12 @@ Pengelompokan halaman tersebut dijelaskan pada tabel berikut.
 		[Pengumuman],
 		[Panggilan proposal, agenda kegiatan, serta pengumuman publik lainnya.],
 		[Menjadi saluran informasi terkini kegiatan LPPM.],
-		[Detail Riset dan Penelitian],
+		[Detail Repositori dan Open Access Viewer],
 		[Abstrak, informasi peneliti, luaran, metrik dampak, serta tautan unduhan dokumen publik.],
 		[Halaman akses terbuka (_open access_) untuk setiap entri riset atau pengabdian.],
+		[Direktori Riset dan Pengabdian],
+		[Daftar penelitian dan pengabdian dengan penyaring berdasarkan bidang dan tahun.],
+		[Menyediakan akses terarah ke daftar lengkap entri penelitian dan pengabdian.],
 	)
 )
 #parbreak()
@@ -184,35 +187,38 @@ _Wireframe_ dibuat sebagai kerangka awal tata letak setiap halaman sebelum peran
 )
 #parbreak()
 #v(1.5pt)
-=== Perancangan Desain UI/UX pada Figma
+=== Perancangan Desain Antarmuka pada FigCraft
 #v(4pt)
-Perancangan desain antarmuka dilakukan pada perangkat perancangan Figma dengan berpedoman pada identitas visual Institut Teknologi PLN serta hasil analisis kebutuhan pengguna. Tahap ini dimulai dengan penyusunan _design system_ yang mencakup palet warna, tipografi, ikon, serta komponen antarmuka. Penyusunan _design system_ bertujuan menjaga konsistensi tampilan antar halaman dan memudahkan proses penyempurnaan.
+Perancangan desain antarmuka dilakukan pada perangkat perancangan FigCraft dengan berpedoman pada identitas visual Institut Teknologi PLN serta hasil analisis kebutuhan pengguna. Tahap ini dimulai dengan penyusunan _design system_ yang mencakup palet warna, tipografi, ikon, serta komponen antarmuka. Penyusunan _design system_ bertujuan menjaga konsistensi tampilan antar halaman dan memudahkan proses penyempurnaan.
 #parbreak()
 Palet warna yang digunakan pada perancangan disusun dengan warna utama yang mencerminkan identitas institusi serta warna pendukung untuk membedakan elemen antarmuka. Nilai warna yang digunakan pada tahap implementasi disajikan pada tabel berikut.
 #parbreak()
+#block(breakable: false)[
 #figure(
 	caption: "Palet Warna pada Perancangan Antarmuka Website LPPM Institut Teknologi PLN",
 	table(
-		columns: (3.6cm, 2.6cm, 1fr),
+		columns: (3.2cm, 2.6cm, 1fr),
 		inset: 6pt,
 		align: (left, left, left),
 		table.header(
 			[*Token Warna*], [*Nilai*], [*Penggunaan*]
 		),
-		[Primary], table.cell(fill: rgb("#002a78"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#002a78")))], [Warna utama: tombol, navigasi aktif, dan aksen],
-		[Primary Dark], table.cell(fill: rgb("#001f61"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#001f61")))], [Variasi warna utama untuk status interaksi],
-		[Success], table.cell(fill: rgb("#45d48a"), inset: 10pt)[#align(center, text(fill: rgb("#0d2b6b"), size: 9pt, raw("#45d48a")))], [Aksen penekanan, misalnya pada judul],
-		[Text Heading], table.cell(fill: rgb("#0d2b6b"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#0d2b6b")))], [Warna teks judul],
-		[Text Body], table.cell(fill: rgb("#596273"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#596273")))], [Warna teks isi],
-		[Text Muted], table.cell(fill: rgb("#7d8493"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#7d8493")))], [Warna teks keterangan sekunder],
-		[Surface], table.cell(fill: rgb("#ffffff"), stroke: 0.5pt, inset: 10pt)[#align(center, text(size: 9pt, raw("#ffffff")))], [Latar kartu dan panel],
-		[Surface Soft], table.cell(fill: rgb("#f8f8ff"), stroke: 0.5pt, inset: 10pt)[#align(center, text(size: 9pt, raw("#f8f8ff")))], [Latar halaman],
-		[Surface Blue], table.cell(fill: rgb("#f1f3ff"), stroke: 0.5pt, inset: 10pt)[#align(center, text(size: 9pt, raw("#f1f3ff")))], [Latar sorotan dan bagian informasi],
-		[Border], table.cell(fill: rgb("#e7e9f3"), stroke: 0.5pt, inset: 10pt)[#align(center, text(size: 9pt, raw("#e7e9f3")))], [Garis pembatas dan tepi kartu],
+		[Primary], table.cell(fill: rgb("#00236f"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#00236f")))], [Warna utama: tombol aksi, judul angka, dan tautan utama],
+		[Primary Deep], table.cell(fill: rgb("#172554"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#172554")))], [Warna latar bagian utama (_hero_) dan aksen gelap],
+		[Accent], table.cell(fill: rgb("#006398"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#006398")))], [Warna ikon informasi dan aksen sekunder],
+		[Success], table.cell(fill: rgb("#10b981"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#10b981")))], [Warna indikator pertumbuhan dan capaian],
+		[Warning], table.cell(fill: rgb("#f59e0b"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#f59e0b")))], [Warna indikator pencapaian dan status khusus],
+		[Text Heading], table.cell(fill: rgb("#131b2e"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#131b2e")))], [Warna teks judul dan label utama],
+		[Text Muted], table.cell(fill: rgb("#64748b"), inset: 10pt)[#align(center, text(fill: white, size: 9pt, raw("#64748b")))], [Warna teks keterangan sekunder],
+		[Surface], table.cell(fill: rgb("#ffffff"), stroke: 0.5pt, inset: 10pt)[#align(center, text(size: 9pt, raw("#ffffff")))], [Latar kartu, panel, dan area pencarian],
+		[Background], table.cell(fill: rgb("#faf8ff"), stroke: 0.5pt, inset: 10pt)[#align(center, text(size: 9pt, raw("#faf8ff")))], [Latar utama halaman],
+		[Surface Alt], table.cell(fill: rgb("#f2f3ff"), stroke: 0.5pt, inset: 10pt)[#align(center, text(size: 9pt, raw("#f2f3ff")))], [Latar sorotan bagian dan _footer_],
+		[Border Soft], table.cell(fill: rgb("#e2e7ff"), stroke: 0.5pt, inset: 10pt)[#align(center, text(size: 9pt, raw("#e2e7ff")))], [Garis pembatas, garis aksen, dan area sorotan],
 	)
 )
+]
 #parbreak()
-Selain palet warna, _design system_ memuat ketentuan tipografi dan ikon. Huruf yang digunakan adalah _Plus Jakarta Sans_ dengan variasi ketebalan untuk membedakan judul, subjudul, dan teks isi, sedangkan ikon menggunakan _Material Symbols Outlined_ agar tampilan antarmuka konsisten dan mudah dikenali. Komponen antarmuka yang disusun meliputi tombol, kartu informasi, _badge_, _tab_, bidang pencarian, dan navigasi.
+Selain palet warna, _design system_ memuat ketentuan tipografi dan ikon. Huruf utama yang digunakan adalah _Plus Jakarta Sans_ dengan variasi ketebalan untuk membedakan judul, subjudul, dan teks isi, sedangkan _JetBrains Mono_ dipakai pada label kecil dan keterangan tambahan seperti sumber data statistik. Ikon antarmuka disusun sebagai elemen vektor agar tampilan konsisten dan mudah dikenali. Komponen antarmuka yang disusun meliputi tombol, kartu informasi, _badge_, _tab_, bidang pencarian, dan navigasi. Seluruh ketentuan tersebut dicatat sebagai pedoman tertulis dan ditata langsung pada halaman di dalam FigCraft, belum disimpan sebagai komponen siap pakai yang dapat disalin ulang pada dokumen desain.
 #parbreak()
 #figure(
 	caption:  "Design System: Warna, Tipografi, dan Komponen Antarmuka",
@@ -222,62 +228,122 @@ Selain palet warna, _design system_ memuat ketentuan tipografi dan ikon. Huruf y
 Berdasarkan _design system_ tersebut, disusun rancangan desain beresolusi tinggi untuk setiap halaman. Halaman Beranda dirancang dengan bagian pengantar (_hero_) yang memuat judul utama dan bidang pencarian, diikuti oleh ringkasan statistik kegiatan, sorotan inovasi, daftar publikasi terbaru, agenda dan pengumuman, serta jejaring mitra. Rancangan halaman Beranda dapat dilihat pada gambar berikut.
 #parbreak()
 #figure(
-	caption:  "Desain Antarmuka Halaman Beranda",
-	kFigPlaceholder("")
+	caption:  "Desain Antarmuka Halaman Beranda (Bagian 1 dari 2)",
+	align(center, image("../../assets/images/lppm-beranda-1.png", width: 12cm)),
+)
+#parbreak()
+#figure(
+	caption:  "Desain Antarmuka Halaman Beranda (Bagian 2 dari 2)",
+	align(center, image("../../assets/images/lppm-beranda-2.png", width: 12cm)),
 )
 #parbreak()
 Halaman Riset & Pengabdian dirancang untuk menyajikan informasi dua pilar kegiatan LPPM. Halaman ini memuat bagian pengantar, penjelasan mengenai penelitian terapan dan pengabdian kepada masyarakat, alur pengelolaan kegiatan, sorotan riset dan pengabdian unggulan, serta akses cepat beserta unduhan panduan bagi dosen.
 #parbreak()
 #figure(
-	caption:  "Desain Antarmuka Halaman Riset & Pengabdian",
-	kFigPlaceholder("")
+	caption:  "Desain Antarmuka Halaman Riset & Pengabdian (Bagian 1 dari 3)",
+	align(center, image("../../assets/images/lppm-riset-pengabdian-1.png", width: 12cm)),
+)
+#parbreak()
+#figure(
+	caption:  "Desain Antarmuka Halaman Riset & Pengabdian (Bagian 2 dari 3)",
+	align(center, image("../../assets/images/lppm-riset-pengabdian-2.png", width: 12cm)),
+)
+#parbreak()
+#figure(
+	caption:  "Desain Antarmuka Halaman Riset & Pengabdian (Bagian 3 dari 3)",
+	align(center, image("../../assets/images/lppm-riset-pengabdian-3.png", width: 12cm)),
 )
 #parbreak()
 Halaman Prototipe & Produk Inovasi dirancang sebagai galeri hasil inovasi dengan penyaringan dan pengendalian lingkup penelitian, serta informasi tahap kesiapterapan teknologi. Halaman Mitra & Konsorsium dirancang untuk menyajikan skema kolaborasi, direktori mitra terverifikasi, konsorsium riset prioritas, alur pengajuan kemitraan, dan formulir minat kerja sama. Halaman Pengumuman dirancang dengan tata letak dua kolom yang memuat panggilan proposal sebagai sorotan, daftar pengumuman, serta agenda akademik.
 #parbreak()
 #figure(
-	caption:  "Desain Antarmuka Halaman Prototipe & Produk Inovasi",
-	kFigPlaceholder("")
+	caption:  "Desain Antarmuka Halaman Prototipe & Produk Inovasi (Bagian 1 dari 3)",
+	align(center, image("../../assets/images/lppm-prototipe-inovasi-1.png", width: 12cm)),
 )
 #parbreak()
 #figure(
-	caption:  "Desain Antarmuka Halaman Mitra & Konsorsium",
-	kFigPlaceholder("")
+	caption:  "Desain Antarmuka Halaman Prototipe & Produk Inovasi (Bagian 2 dari 3)",
+	align(center, image("../../assets/images/lppm-prototipe-inovasi-2.png", width: 12cm)),
 )
 #parbreak()
 #figure(
-	caption:  "Desain Antarmuka Halaman Pengumuman",
-	kFigPlaceholder("")
+	caption:  "Desain Antarmuka Halaman Prototipe & Produk Inovasi (Bagian 3 dari 3)",
+	align(center, image("../../assets/images/lppm-prototipe-inovasi-3.png", width: 12cm)),
 )
 #parbreak()
-Halaman Detail Riset dan Penelitian dirancang sebagai halaman akses terbuka yang memuat judul, informasi peneliti, abstrak, metrik dampak, serta tautan unduhan dokumen publik. Rancangan halaman detail ini melengkapi daftar riset dan pengabdian dengan informasi yang lebih lengkap bagi pengguna.
+#figure(
+	caption:  "Desain Antarmuka Halaman Mitra & Konsorsium (Bagian 1 dari 3)",
+	align(center, image("../../assets/images/lppm-mitra-konsorsium-1.png", width: 12cm)),
+)
 #parbreak()
 #figure(
-	caption:  "Desain Antarmuka Halaman Detail Riset dan Penelitian",
-	kFigPlaceholder("")
+	caption:  "Desain Antarmuka Halaman Mitra & Konsorsium (Bagian 2 dari 3)",
+	align(center, image("../../assets/images/lppm-mitra-konsorsium-2.png", width: 12cm)),
+)
+#parbreak()
+#figure(
+	caption:  "Desain Antarmuka Halaman Mitra & Konsorsium (Bagian 3 dari 3)",
+	align(center, image("../../assets/images/lppm-mitra-konsorsium-3.png", width: 12cm)),
+)
+#parbreak()
+#figure(
+	caption:  "Desain Antarmuka Halaman Pengumuman (Bagian 1 dari 2)",
+	align(center, image("../../assets/images/lppm-pengumuman-1.png", width: 12cm)),
+)
+#parbreak()
+#figure(
+	caption:  "Desain Antarmuka Halaman Pengumuman (Bagian 2 dari 2)",
+	align(center, image("../../assets/images/lppm-pengumuman-2.png", width: 12cm)),
+)
+#parbreak()
+Halaman Detail Repositori dan Open Access Viewer dirancang sebagai halaman akses terbuka yang memuat judul, informasi peneliti, abstrak, metrik dampak, serta tautan unduhan dokumen publik. Selain itu, halaman Direktori Riset & Pengabdian dirancang untuk menyediakan daftar penelitian dan pengabdian beserta penyaring berdasarkan bidang dan tahun. Kedua halaman tersebut melengkapi halaman daftar dengan informasi yang lebih lengkap bagi pengguna.
+#parbreak()
+#figure(
+	caption:  "Desain Antarmuka Halaman Detail Repositori dan Open Access Viewer (Bagian 1 dari 3)",
+	align(center, image("../../assets/images/lppm-detail-repositori-1.png", width: 12cm)),
+)
+#parbreak()
+#figure(
+	caption:  "Desain Antarmuka Halaman Detail Repositori dan Open Access Viewer (Bagian 2 dari 3)",
+	align(center, image("../../assets/images/lppm-detail-repositori-2.png", width: 12cm)),
+)
+#parbreak()
+#figure(
+	caption:  "Desain Antarmuka Halaman Detail Repositori dan Open Access Viewer (Bagian 3 dari 3)",
+	align(center, image("../../assets/images/lppm-detail-repositori-3.png", width: 12cm)),
+)
+#parbreak()
+#figure(
+	caption:  "Desain Antarmuka Halaman Direktori Riset & Pengabdian (Bagian 1 dari 2)",
+	align(center, image("../../assets/images/lppm-direktori-riset-1.png", width: 12cm)),
+)
+#parbreak()
+#figure(
+	caption:  "Desain Antarmuka Halaman Direktori Riset & Pengabdian (Bagian 2 dari 2)",
+	align(center, image("../../assets/images/lppm-direktori-riset-2.png", width: 12cm)),
 )
 #parbreak()
 #v(1.5pt)
-=== Pembuatan Prototipe Interaktif
+=== Penyusunan Alur Navigasi dan Rancangan Prototipe
 #v(4pt)
-Setelah rancangan desain setiap halaman selesai, tahap berikutnya adalah pembuatan prototipe interaktif. Prototipe ini menghubungkan antar halaman melalui tautan dan tindakan (_interaction_) sehingga menggambarkan alur penggunaan website secara menyeluruh. Prototipe interaktif memungkinkan pengguna berpindah dari halaman Beranda ke halaman daftar, membuka halaman detail, serta mengakses bagian pencarian dan navigasi sebagaimana pada penggunaan website yang sesungguhnya.
+Setelah rancangan desain setiap halaman selesai, tahap berikutnya adalah penyusunan alur navigasi antar halaman. Alur tersebut merangkum perpindahan pengguna dari halaman Beranda menuju halaman daftar informasi, halaman detail riset, serta halaman pembicaraan kerja sama, sebagaimana ditunjukkan oleh susunan menu dan _call-to-action_ pada setiap layar. Penyusunan alur navigasi bertujuan memastikan setiap halaman memiliki pintu masuk yang jelas dan tidak terjadi keterputusan informasi.
 #parbreak()
-Pembuatan prototipe bertujuan untuk memvalidasi alur navigasi dan memastikan rancangan dapat dioperasikan sebelum tahap implementasi. Prototipe tersebut juga menjadi sarana komunikasi antara perancang dan pihak terkait, sehingga masukan terhadap rancangan dapat disampaikan secara lebih terarah.
+Rancangan pada dokumen FigCraft disusun sebagai layar beresolusi tinggi yang dilengkapi dengan alur navigasi tertulis. Pengikatan tautan prototipe interaktif pada dokumen desain belum dikonfigurasi, sehingga pengujian perilaku klik dan transisi antarhalaman belum dapat dilakukan dan menjadi tindak lanjut pada tahap berikutnya.
 #parbreak()
 #figure(
-	caption:  "Prototipe Interaktif Website LPPM Institut Teknologi PLN",
-	kFigPlaceholder("alur prototipe interaktif"),
+	caption:  "Rancangan Alur Navigasi Antarhalaman Website LPPM Institut Teknologi PLN",
+	kFigPlaceholder("rancangan alur navigasi antarhalaman"),
 )
 #parbreak()
 #v(1.5pt)
 === Evaluasi Usability dan Penyempurnaan Rancangan
 #v(4pt)
-Evaluasi dilakukan terhadap prototipe rancangan untuk memperoleh gambaran mengenai kemudahan penggunaan website. Evaluasi dilaksanakan dengan meninjau rancangan berdasarkan prinsip _usability_ serta melibatkan calon pengguna dalam menyelesaikan sejumlah tugas, seperti menemukan informasi penelitian tertentu, mengakses halaman detail riset, dan menemukan informasi peluang kerja sama. Selama pengujian, penguji mengamati langkah yang ditempuh pengguna serta mencatat kesulitan yang muncul.
+Evaluasi dilakukan terhadap rancangan layar untuk memperoleh gambaran mengenai kemudahan penggunaan website. Evaluasi dilaksanakan melalui peninjauan (_review_) bersama pembimbing lapangan, meliputi pemeriksaan kejelasan label menu, urutan informasi pada setiap halaman, serta kesinambungan alur navigasi dari halaman Beranda menuju halaman daftar dan halaman detail. Masukan yang diperoleh menjadi dasar penyempurnaan rancangan.
 #parbreak()
-Untuk memperoleh gambaran kuantitatif mengenai persepsi pengguna terhadap kemudahan penggunaan, digunakan kuesioner _System Usability Scale_ (SUS). Kuesioner diisi oleh sejumlah responden setelah mencoba prototipe, kemudian skor dihitung dan diinterpretasikan. Kriteria dan aspek yang dievaluasi disajikan pada tabel berikut.
+Evaluasi pada kegiatan ini bersifat internal dan tidak melibatkan pengujian terstruktur kepada calon pengguna. Aspek yang ditinjau mencakup efektivitas, efisiensi, kepuasan, konsistensi navigasi, dan kemudahan pencarian informasi. Kriteria dan aspek yang ditinjau disajikan pada tabel berikut.
 #parbreak()
 #figure(
-	caption: "Aspek Evaluasi Usability pada Rancangan Website LPPM",
+	caption: "Aspek Peninjauan Usability pada Rancangan Website LPPM",
 	table(
 		columns: (1cm, 3.6cm, 1fr),
 		inset: 6pt,
@@ -293,30 +359,11 @@ Untuk memperoleh gambaran kuantitatif mengenai persepsi pengguna terhadap kemuda
 	)
 )
 #parbreak()
-Hasil evaluasi menunjukkan beberapa masukan yang kemudian digunakan sebagai dasar penyempurnaan rancangan. Penyempurnaan dilakukan pada aspek kejelasan label menu, penyederhanaan langkah menuju halaman detail, serta peningkatan keterbacaan teks dan kontras elemen antarmuka. Ringkasan hasil pengukuran SUS disajikan pada tabel berikut.
+Hasil peninjauan menunjukkan beberapa masukan yang kemudian digunakan sebagai dasar penyempurnaan rancangan. Penyempurnaan dilakukan pada aspek kejelasan label menu, penyederhanaan langkah menuju halaman detail, serta peningkatan keterbacaan teks dan kontras elemen antarmuka. Temuan tersebut dirangkum dan ditindaklanjuti pada tahap penyempurnaan rancangan.
 #parbreak()
 #figure(
-	caption: "Ringkasan Hasil Pengukuran System Usability Scale (SUS)",
-	table(
-		columns: (1cm, 1fr, 2.4cm, 3cm),
-		inset: 6pt,
-		align: (center, left, center, center),
-		table.header(
-			[*No*], [*Responden*], [*Skor SUS*], [*Kategori*]
-		),
-		[1], [Responden 1], [……], [……],
-		[2], [Responden 2], [……], [……],
-		[3], [Responden 3], [……], [……],
-		[4], [Responden 4], [……], [……],
-		[5], [Responden 5], [……], [……],
-		table.cell(colspan: 2)[*Rata-rata*], [……], [……],
-	)
-)
-// TODO: Isi tabel hasil pengukuran SUS dengan data/responden sebenarnya.
-#parbreak()
-#figure(
-	caption:  "Hasil Evaluasi Usability dan Penyempurnaan Rancangan",
-	kFigPlaceholder("grafik hasil evaluasi usability"),
+	caption:  "Hasil Peninjauan Usability dan Penyempurnaan Rancangan",
+	kFigPlaceholder("rangkuman hasil peninjauan usability"),
 )
 #parbreak()
-Setelah penyempurnaan dilakukan, rancangan disusun kembali dalam bentuk aset desain dan prototipe akhir yang siap dijadikan acuan pada tahap pengembangan website LPPM Institut Teknologi PLN.
+Setelah penyempurnaan dilakukan, rancangan disusun kembali dalam bentuk aset desain layar dan pedoman alur navigasi yang siap dijadikan acuan pada tahap pengembangan website LPPM Institut Teknologi PLN.

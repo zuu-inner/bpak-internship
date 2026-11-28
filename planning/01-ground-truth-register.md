@@ -200,3 +200,23 @@ Jika sumber (3) bertentangan dengan (1), yang menang adalah (1), kecuali ada dok
 3. `CONFLICT` hanya boleh menjadi `VERIFIED` setelah salah satu pihak dibuktikan salah atau keputusan resmi diambil (catat di `05-decisions-log.md`).
 4. `UNKNOWN` tidak boleh berubah menjadi `ASSUMPTION` tanpa catatan alasan.
 5. Jangan pernah menyalin PII (nama/email/NIDN) ke register ini.
+
+## 12. Pembaruan Phase 1 (28 November 2026)
+
+| ID | Pernyataan | Bukti | Klasifikasi |
+|---|---|---|---|
+| GT-M-12 | Unit magang = BPAK; LPPM = objek perancangan | Konfirmasi pengguna; tidak ada surat penempatan | `SUPPORTED` |
+| GT-R-11 | Bibliography path diperbaiki ke `../assets/cites/cites.bib`; build sukses tanpa workaround | `main.typ`; build 53 halaman | `VERIFIED` |
+| GT-N-31 | Ucapan Terima Kasih ditulis ulang; klaim CMS dan blok 104 kata dihapus | `004-ucapan_terimakasih.typ`; PDF hlm. 5 | `VERIFIED` |
+| GT-N-32 | Bab II/III diselaraskan: BPAK unit magang, LPPM objek perancangan | PDF hlm. 19, 28–29, 32–33 | `VERIFIED` |
+| GT-N-33 | “Figma” masih muncul di beberapa bagian `.typ` dan 10 halaman PDF | `grep`; PDF | `CONFLICT` — menunggu Q-05 |
+| GT-N-34 | Typo “Insitut” sudah diperbaiki menjadi “Institut” | `metadata.json`; PDF | `VERIFIED` |
+| GT-N-35 | “Figma” 0 kemunculan; “FigCraft” 11 halaman; entri `figma_docs` dihapus dari bib | `grep`; PDF 70 hlm. | `VERIFIED` |
+| GT-N-36 | Tabel SUS dihapus; evaluasi disebut peninjauan internal bersama pembimbing lapangan | `008-bab_4.typ`; PDF | `VERIFIED` |
+| GT-N-37 | Kolom Bukti log book dihapus; 0 `……` di PDF | `007-bab_3.typ`; PDF | `VERIFIED` |
+| GT-N-38 | Klaim “wawancara/wawancara pihak terkait/pengujian calon pengguna” tidak lagi ada; diganti komunikasi informal + review internal | `grep`; PDF | `VERIFIED` |
+| GT-D-05 | FigCraft: 8 layar (6 frame utama + 2 frame dalam grup “Detail”); huruf Plus Jakarta Sans + JetBrains Mono | `get_node` id 3576/3577/4295 | `VERIFIED` |
+| GT-D-06 | Palet aktual artefak: `#00236F`, `#172554`, `#006398`, `#10B981`, `#F59E0B`, `#131B2E`, `#64748B`, `#FFFFFF`, `#FAF8FF`, `#F2F3FF`, `#E2E7FF`; 9 dari 10 nilai tabel lama tidak ditemukan | `get_node` id 6/414/398; PDF Tabel 4.2 | `VERIFIED` |
+| GT-D-07 | FigCraft tidak memuat `interactions` pada frame yang diperiksa (Beranda/Detail) | `get_node` fields `interactions` | `VERIFIED` |
+| GT-D-08 | FigCraft: 0 style, 0 variable, 0 component, 0 instance | `open_file` summary; `inspect_document` | `VERIFIED` |
+| GT-D-09 | Gambar desain: 18 bagian potongan dari 7 tangkapan layar asli (7 layar tanpa grup), 18 halaman figure baru di Bab IV | `scripts/slice_design_screens.py`; PDF | `VERIFIED` |

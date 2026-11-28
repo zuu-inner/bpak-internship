@@ -126,4 +126,4 @@
 #include "pages/007-bab_3.typ"
 #include "pages/008-bab_4.typ"
 #include "pages/009-bab_5.typ"
-#bibliography("assets/cites.bib")
+#bibliography("../assets/cites/cites.bib")

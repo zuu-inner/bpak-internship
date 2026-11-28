@@ -12,6 +12,8 @@
 | P1 | 11 | Bab III–V tidak bisa dipertanggungjawabkan |
 | P2 | 8 | Kualitas dan legalitas menurun, tetapi tidak memblokir |
 
+**Status 28 Nov 2026:** seluruh P0 sudah dijawab (Q-01..Q-05). Q-07/Q-08/Q-09/Q-10/Q-11/Q-12/Q-13/Q-14 juga sudah dijawab. Sisa yang masih terbuka dan memblokir: Q-16, Q-17, Q-19, Q-20.
+
 ## 1. P0 — Pemblokir utama
 
 ### Q-01 — Di unit mana mahasiswa sebenarnya ditempatkan?
@@ -25,6 +27,8 @@
 - **Default jika tidak dijawab:** **jangan menulis**; hentikan Phase 1. Jangan memilih berdasarkan jumlah kemunculan kata.
 - **Pemilik:** mahasiswa + pembimbing lapangan.
 - **Memblokir:** Phase 1, 2, 4.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **A (BPAK)**. Lihat **D-16**, **D-17**.
+- **Jawaban:** mahasiswa magang di BPAK; LPPM hanya objek perancangan. Tidak ada surat penempatan, jadi status bukti tetap `SUPPORTED` sampai ada konfirmasi tertulis pembimbing.
 
 ### Q-02 — Apa judul final laporan?
 
@@ -37,6 +41,8 @@
 - **Default:** tunda; jangan mengubah judul sebelum Q-01.
 - **Pemilik:** mahasiswa + pembimbing magang.
 - **Memblokir:** Phase 1, 4.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **A dipertahankan sementara**. Lihat **D-19**.
+- **Jawaban:** judul memuat BPAK (unit) + LPPM (objek) sehingga konsisten dengan D-16; keputusan final tetap milik pembimbing.
 
 ### Q-03 — Apakah proyek “Aplikasi Web Repository Dokumen dengan CMS” pernah dikerjakan?
 
@@ -46,6 +52,8 @@
 - **Default:** hapus dan tulis ulang ucapan yang relevan dengan LPPM/UI-UX.
 - **Pemilik:** mahasiswa.
 - **Memblokir:** Phase 1, 4.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **B (hapus)**. Lihat **D-18**.
+- **Jawaban:** Ucapan Terima Kasih ditulis ulang; klaim “Aplikasi Web Repository Dokumen dengan CMS” dan blok 104 kata yang identik dengan docx contoh dihapus. Artefak repo tidak menunjukkan proyek CMS.
 
 ### Q-04 — Apakah ada dokumen resmi penempatan?
 
@@ -55,6 +63,8 @@
 - **Default:** minta konfirmasi tertulis; jangan mengarang.
 - **Pemilik:** mahasiswa.
 - **Memblokir:** Phase 1, 8 (lampiran).
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **B (tidak ada surat penempatan)**. Lihat **D-17**.
+- **Jawaban:** bukti unit = konfirmasi pengguna; diserahkan sebagai `SUPPORTED` sampai pembimbing memberi pernyataan tertulis.
 
 ### Q-05 — Alat desain mana yang menjadi sumber kebenaran: Figma atau FigCraft?
 
@@ -67,6 +77,8 @@
 - **Default:** ganti istilah menjadi “FigCraft” dan kualifikasi klaim prototipe.
 - **Pemilik:** mahasiswa + pembimbing.
 - **Memblokir:** Phase 3, 4.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **B (FigCraft)**. Lihat **D-20**.
+- **Jawaban:** konfirmasi langsung pengguna; tidak ada file `.fig` maupun link Figma di repo.
 
 ## 2. P1 — Pemblokir konten
 
@@ -78,6 +90,7 @@
 - **Default:** anggap tidak ada; gunakan FigCraft.
 - **Pemilik:** mahasiswa.
 - **Memblokir:** Phase 3.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **B (tidak ada file/link Figma)**. Lihat **D-20**.
 
 ### Q-07 — Di mana data mentah SUS?
 
@@ -87,6 +100,8 @@
 - **Default:** hapus tabel SUS dan ganti dengan evaluasi kualitatif yang benar-benar dilakukan.
 - **Pemilik:** mahasiswa.
 - **Memblokir:** Phase 2, 4.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **C (tidak ada)**. Lihat **D-21**.
+- **Jawaban:** tabel SUS dihapus; SUS tetap dijelaskan sebagai konsep teori tanpa diklaim sebagai hasil kegiatan.
 
 ### Q-08 — Siapa 5 responden SUS dan bagaimana rekrutmennya?
 
@@ -96,6 +111,7 @@
 - **Default:** tulis “responden tidak terdokumentasi” dan turunkan klaim.
 - **Pemilik:** mahasiswa.
 - **Memblokir:** Phase 2, 4.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **D (tidak terdokumentasi)** karena tidak ada hasil pengujian SUS. Lihat **D-21**.
 
 ### Q-09 — Apakah log book punya bukti untuk setiap baris?
 
@@ -105,6 +121,8 @@
 - **Default:** kurangi baris yang tidak berbukti; tandai rekonstruksi.
 - **Pemilik:** mahasiswa.
 - **Memblokir:** Phase 2, 4.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **C (tidak ada bukti per baris)**. Lihat **D-22**.
+- **Jawaban:** kolom Bukti dihapus dari tabel rekap kegiatan; 13 baris kegiatan dipertahankan sebagai rekap, bukan sebagai bukti terverifikasi.
 
 ### Q-10 — Apakah wawancara/pengamatan pengguna benar-benar dilakukan?
 
@@ -114,6 +132,8 @@
 - **Default:** tulis sebagai “rencana” atau hapus klaim.
 - **Pemilik:** mahasiswa.
 - **Memblokir:** Phase 2, 4.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **B (dilakukan, tanpa catatan)**. Lihat **D-23**.
+- **Jawaban:** klaim dikualifikasi menjadi komunikasi informal + observasi website; tidak ada klaim kuesioner/transkrip.
 
 ### Q-11 — Apakah “design system” akan diformalkan?
 
@@ -126,6 +146,8 @@
 - **Default:** B — paling jujur dengan artefak saat ini.
 - **Pemilik:** mahasiswa + pembimbing.
 - **Memblokir:** Phase 3, 4.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **B (kualifikasi, tidak diformalkan)**. Lihat **D-25**.
+- **Jawaban:** laporan menyatakan pedoman ditata manual di FigCraft, belum disimpan sebagai komponen siap pakai; style/variable/component tidak dibuat.
 
 ### Q-12 — Palet mana yang benar: tabel laporan atau warna FigCraft?
 
@@ -138,6 +160,8 @@
 - **Default:** A — selaraskan tabel dengan artefak.
 - **Pemilik:** mahasiswa.
 - **Memblokir:** Phase 3, 4.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **A (pakai palet FigCraft)**. Lihat **D-26**.
+- **Jawaban:** 11 token warna diekstrak langsung dari artefak (bukan dari ingatan) dan ditulis ulang di Tabel 4.2.
 
 ### Q-13 — Apakah prototipe benar-benar interaktif?
 
@@ -147,6 +171,8 @@
 - **Default:** C sampai terbukti.
 - **Pemilik:** mahasiswa.
 - **Memblokir:** Phase 3, 4.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **C (tidak ada interaksi; klaim diganti)**. Lihat **D-27**.
+- **Jawaban:** pemeriksaan node FigCraft menemukan 0 `interactions`; bagian 4.2.6 diubah menjadi “Penyusunan Alur Navigasi dan Rancangan Prototipe” dan tidak mengklaim prototipe interaktif.
 
 ### Q-14 — Apakah layar “Direktori Riset & Pengabdian” bagian dari deliverable?
 
@@ -156,6 +182,8 @@
 - **Default:** A — lebih lengkap.
 - **Pemilik:** mahasiswa.
 - **Memblokir:** Phase 3, 4, 6.
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **A (ya)**. Lihat **D-28**, **D-29**.
+- **Jawaban:** grup “Detail” berisi dua frame berbeda, jadi laporan sekarang mencantumkan 8 halaman (6 frame utama + 2 frame dalam grup), bukan 6.
 
 ### Q-15 — Apa hubungan SIM-LPPM (desain) dengan SIMPELMAS (repo)?
 
@@ -165,6 +193,8 @@
 - **Default:** C — jangan jelaskan yang tidak diketahui; gunakan istilah desain apa adanya.
 - **Pemilik:** LPPM/mahasiswa.
 - **Memblokir:** Phase 4 (ringan).
+- **STATUS: `CLOSED`** — 28 Nov 2026, opsi **C (tidak relevan untuk laporan)**.
+- **Jawaban:** istilah “SIM-LPPM” di artefak tidak dijelaskan sebagai hubungan resmi dengan SIMPELMAS; laporan memakai nama halaman asli apa adanya.
 
 ### Q-16 — Apakah situs LPPM live bisa diakses untuk verifikasi?
 

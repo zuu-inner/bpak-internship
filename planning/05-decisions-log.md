@@ -23,6 +23,20 @@
 | D-13 | 28 Nov 2026 | Tidak ada commit, push, PR, atau perubahan konfigurasi MCP | Batasan Phase 0 | Riwayat git tidak berubah | `DECIDED` |
 | D-14 | 28 Nov 2026 | Laporan audit akhir ditulis dalam bahasa Indonesia | Permintaan user | Akan diserahkan setelah planning | `DECIDED` |
 | D-15 | 28 Nov 2026 | Roadmap memakai fase 0–8 dengan gerbang identitas di Phase 1 | Konflik identitas memblokir hampir semua pekerjaan | `03-execution-roadmap.md` | `DECIDED` |
+| D-16 | 28 Nov 2026 | **Unit magang = BPAK**; LPPM adalah objek perancangan | Konfirmasi langsung pengguna; tidak ada surat penempatan | Front matter BPAK dipertahankan; Bab II/III diselaraskan; status bukti `SUPPORTED` | `DECIDED` |
+| D-17 | 28 Nov 2026 | Tidak ada surat penempatan; bukti unit = pernyataan pengguna | Dokumen resmi tidak tersedia | Perlu konfirmasi tertulis pembimbing agar menjadi `VERIFIED` | `DECIDED` |
+| D-18 | 28 Nov 2026 | Ucapan Terima Kasih ditulis ulang; klaim proyek CMS dihapus | Proyek adalah UI/UX LPPM, bukan CMS; blok 104 kata identik dengan docx contoh | `004-ucapan_terimakasih.typ` direvisi; build sukses | `DECIDED` |
+| D-19 | 28 Nov 2026 | Judul saat ini dipertahankan sementara | Judul sudah memuat LPPM (objek) dan BPAK (unit); perubahan menunggu pembimbing | Cover, pengesahan, dan metadata konsisten | `DECIDED` (sementara) |
+| D-20 | 28 Nov 2026 | **Alat desain = FigCraft**; semua istilah “Figma” diganti | Konfirmasi pengguna; satu-satunya artefak adalah `lppm-website.figcraft` | 13 klaim Figma diganti di 5 file; 0 “Figma” di PDF; entri `figma_docs` dihapus dari bib | `DECIDED` |
+| D-21 | 28 Nov 2026 | Data SUS **tidak ada** → tabel SUS dihapus, evaluasi disebut kualitatif | Tidak ada data mentah; lisensi riset tidak mendukung angka yang tidak terhitung | `008-bab_4.typ` direvisi; `sauro2016quantifying` tetap dipakai sebagai teori, bukan hasil | `DECIDED` |
+| D-22 | 28 Nov 2026 | Log book **tanpa bukti per baris** → kolom Bukti dihapus, tabel direkam ulang sebagai rekap | Tidak ada dokumen pendukung; 25 `……` dihilangkan semuanya | `007-bab_3.typ`; 0 `……` di seluruh PDF | `DECIDED` |
+| D-23 | 28 Nov 2026 | Riset pengguna **dilakukan tanpa catatan** → klaim dikualifikasi sebagai komunikasi informal | Konfirmasi pengguna; tidak ada transkrip/foto/riwayat wawancara | “wawancara” → “komunikasi informal dengan pembimbing lapangan” | `DECIDED` |
+| D-24 | 28 Nov 2026 | Evaluasi = **review internal**, bukan pengujian terstruktur | Tidak ada data pengujian calon pengguna | Bab IV 4.2.5 ditulis ulang; aksen “review bersama pembimbing” | `DECIDED` |
+| D-25 | 28 Nov 2026 | Design system **tidak diformalkan** di FigCraft; disebut pedoman tertulis | FigCraft: 0 style, 0 variable, 0 component | Pernyataan eksplisit di `008-bab_4.typ` — klaim tidak dilebihkan | `DECIDED` |
+| D-26 | 28 Nov 2026 | Palet laporan **ditimpa** oleh warna asli FigCraft | 9 dari 10 nilai lama tidak ada di artefak | Tabel 4.2 memakai 11 token asli: `#00236F`, `#172554`, `#006398`, `#10B981`, `#F59E0B`, `#131B2E`, `#64748B`, `#FFFFFF`, `#FAF8FF`, `#F2F3FF`, `#E2E7FF` | `DECIDED` |
+| D-27 | 28 Nov 2026 | **Prototipe interaktif tidak diklaim**; FigCraft tidak membawa interaction | Audit node: 0 `interactions` pada seluruh frame | Bocaan 10 baris diganti “penyusunan alur navigasi” | `DECIDED` |
+| D-28 | 28 Nov 2026 | 7 layar FigCraft **diekspor** sebagai gambar dan dipotong menjadi 18 bagian | Layar panjang 1304×3900–6600 px; potong menjaga keterbacaan | `scripts/slice_design_screens.py` + `assets/images/lppm-*.png` (gitignored) | `DECIDED` |
+| D-29 | 28 Nov 2026 | Nama layar ke-6/7 dipisah sesuai artefak | Grup “Detail” berisi 2 frame berbeda | “Detail Repositori & Open Access Viewer” + “Direktori Riset & Pengabdian” | `DECIDED` |
 
 ## 2. Keputusan yang menunggu (belum boleh dianggap final)
 
@@ -39,12 +53,14 @@
 | PD-09 | Commit `AGENTS.md` dan `planning/`? | A/B/C | Commit setelah disetujui | User | Phase 8 |
 | PD-10 | Siapa penyetuju final? | A/B/C | Pembimbing magang + lapangan + Kaprodi | Mahasiswa | Phase 8 |
 
+**Status:** PD-01 dijawab lewat **D-16** (BPAK). PD-02 dijawab sementara lewat **D-19**. PD-03 dijawab lewat **D-20** (FigCraft). PD-04 dijawab lewat **D-21** (hapus tabel SUS). PD-05 dijawab lewat **D-25** (kualifikasi, tidak diformalkan). PD-06 dijawab lewat **D-26** (pakai warna FigCraft). PD-07 dijawab lewat **D-29** (8 layar: 6 frame + 2 frame dalam grup). PD-08 tetap terbuka (SIM-LPPM/SIMPELMAS tidak dijelaskan). PD-09/PD-10 menunggu Phase 8.
+
 ## 3. Keputusan yang ditunda dengan sadar
 
 | ID | Hal | Alasan ditunda | Kapan ditinjau |
 |---|---|---|---|
-| DD-01 | Mengganti semua istilah “Figma” | Menunggu PD-03 | Setelah Q-05/Q-06 |
-| DD-02 | Menghapus/menulis ulang Ucapan Terima Kasih | Menunggu Q-03 | Phase 1 |
+| DD-01 | ~~Mengganti semua istilah “Figma”~~ | **Selesai** via D-20 | — |
+| DD-02 | ~~Menghapus/menulis ulang Ucapan Terima Kasih~~ | **Selesai** via D-18 | — |
 | DD-03 | Menghapus aset BPAK dari repo | Aset di-ignore; bisa disimpan sebagai arsip | Phase 6 |
 | DD-04 | Memformalkan style/variable/component FigCraft | Menunggu PD-05 | Phase 3 |
 | DD-05 | Menambah lampiran | Menunggu Q-20 | Phase 8 |
