@@ -220,3 +220,17 @@ Jika sumber (3) bertentangan dengan (1), yang menang adalah (1), kecuali ada dok
 | GT-D-07 | FigCraft tidak memuat `interactions` pada frame yang diperiksa (Beranda/Detail) | `get_node` fields `interactions` | `VERIFIED` |
 | GT-D-08 | FigCraft: 0 style, 0 variable, 0 component, 0 instance | `open_file` summary; `inspect_document` | `VERIFIED` |
 | GT-D-09 | Gambar desain: 18 bagian potongan dari 7 tangkapan layar asli (7 layar tanpa grup), 18 halaman figure baru di Bab IV | `scripts/slice_design_screens.py`; PDF | `VERIFIED` |
+| GT-D-10 | Gambar buatan sendiri: sitemap, design system, alur navigasi, kedudukan mahasiswa, tahapan — semuanya dari data artefak/teks laporan | file `assets/images/lppm-*.png`; PDF hlm. 29, 32, 40, 43, 47, 66 | `VERIFIED` (sebagai gambar turunan) |
+| GT-N-39 | Placeholder tersisa **6** dan semuanya tanpa bukti di repo: portofolio LPPM (2), struktur organisasi (2), _user persona_, _wireframe_ Beranda, hasil peninjauan | PDF; `04-open-questions.md` | `BLOCKED` |
+| GT-N-40 | Klaim “_wireframe_ dibuat untuk setiap halaman” belum punya artefak di repo | Tidak ada file _wireframe_ di `assets/`/`data/` | `ASSUMPTION` — perlu artefak atau revisi kalimat |
+
+## 13. Klaim yang masih perlu bukti (lanjutan)
+
+| Klaim | Lokasi | Bukti yang diminta |
+|---|---|---|
+| Portofolio penelitian dan publikasi LPPM | Bab II 2.2.4 | Daftar penelitian/publikasi resmi |
+| Portofolio pengabdian dan hilirisasi | Bab II 2.2.4 | Daftar program pengabdian resmi |
+| Struktur organisasi ITPLN dan unit kerja LPPM | Bab II 2.3 | Bagan organisasi resmi |
+| _User persona_ pengguna | Bab IV 4.2.1 | Catatan riset pengguna (D-23: komunikasi informal, belum terdokumentasi) |
+| _Wireframe_ setiap halaman | Bab IV 4.2.3 | Artefak _wireframe_ atau revisi kalimat |
+| Hasil peninjauan _usability_ | Bab IV 4.2.5 | Catatan _review_ bersama pembimbing lapangan |

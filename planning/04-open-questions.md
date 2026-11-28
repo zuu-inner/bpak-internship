@@ -14,6 +14,8 @@
 
 **Status 28 Nov 2026:** seluruh P0 sudah dijawab (Q-01..Q-05). Q-07/Q-08/Q-09/Q-10/Q-11/Q-12/Q-13/Q-14 juga sudah dijawab. Sisa yang masih terbuka dan memblokir: Q-16, Q-17, Q-19, Q-20.
 
+**Temuan baru (setelah Q-05 dijawab):** 6 placeholder gambar tidak bisa diisi tanpa data baru — portofolio LPPM (2), struktur organisasi (2), _user persona_, _wireframe_ Beranda, dan hasil peninjauan. Klaim _wireframe_ belum punya artefak pendukung (`GT-N-40`). Pertanyaan baru **Q-29** didaftarkan di bawah.
+
 ## 1. P0 — Pemblokir utama
 
 ### Q-01 — Di unit mana mahasiswa sebenarnya ditempatkan?
@@ -240,6 +242,15 @@
 - **Default:** A jika data tersedia; jika tidak, kosongkan dengan sadar.
 - **Pemilik:** mahasiswa.
 - **Memblokir:** Phase 8.
+
+### Q-29 — Apakah artefak _wireframe_ benar-benar ada?
+
+- **Mengapa penting:** Bab IV mengklim proses _wireframe_ tetapi tidak ada file _wireframe_ di repo; jika tidak ada, kalimat harus direvisi (bukan dibiarkan sebagai klaim tanpa bukti).
+- **Bukti:** berkas _wireframe_ (PNG/PDF/`figcraft`), tangkapan layar, atau konfirmasi bahwa tahap itu dilakukan di atas kertas.
+- **Opsi:** A. Ada artefak; B. Dilakukan tanpa disimpan digital; C. Tidak dilakukan.
+- **Default:** tanyakan ke pengguna; status sementara `ASSUMPTION`.
+- **Pemilik:** mahasiswa.
+- **Memblokir:** Phase 4, 6.
 
 ## 3. P2 — Kualitas dan legalitas
 
