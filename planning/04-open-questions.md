@@ -209,6 +209,8 @@
 
 ### Q-17 — Dari mana sumber struktur, visi, dan misi LPPM?
 
+- **STATUS: sebagian dijawab** — 28 Nov 2026. Struktur **BPAK** (unit tempat magang) sudah terisi dari bagan di `out/example_report` → **D-30**, `SUPPORTED`. Bagan **LPPM** dan **struktur institusi** masih kosong karena tidak ada di repo maupun di laporan contoh. Visi/misi LPPM tetap memakai visi/misi institusi yang tersitasi (`@itpln:visi_dan_misi`); visi/misi BPAK sendiri tersedia di laporan contoh tetapi **belum dipakai** karena belum terverifikasi (lihat D-30).
+
 - **Mengapa penting:** aset yang ada adalah BPAK; empat figure LPPM masih placeholder.
 - **Bukti:** dokumen resmi LPPM, halaman tentang, wawancara, atau publikasi.
 - **Opsi:** A. Dokumen resmi; B. Website; C. Tidak tersedia.

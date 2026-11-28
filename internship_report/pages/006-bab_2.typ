@@ -171,7 +171,7 @@ Portofolio yang dimiliki LPPM menjadi salah satu bahan pertimbangan dalam peranc
 #v(1.5pt)
 == Struktur Organisasi
 #v(4pt)
-Struktur organisasi merupakan kerangka formal yang menggambarkan kedudukan, tugas, dan hubungan kerja antar unit dalam suatu organisasi. Pada bagian ini diuraikan struktur organisasi Institut Teknologi PLN secara umum, struktur organisasi LPPM sebagai objek perancangan, serta kedudukan mahasiswa dalam pelaksanaan kegiatan magang. Uraian ini bertujuan memberikan gambaran mengenai konteks kelembagaan yang melatarbelakangi perancangan UI/UX website LPPM Institut Teknologi PLN.
+Struktur organisasi merupakan kerangka formal yang menggambarkan kedudukan, tugas, dan hubungan kerja antar unit dalam suatu organisasi. Pada bagian ini diuraikan struktur organisasi Institut Teknologi PLN secara umum, struktur organisasi Bagian Pengembangan Akademik (BPAK) sebagai unit tempat pelaksanaan magang, struktur organisasi LPPM sebagai objek perancangan, serta kedudukan mahasiswa dalam pelaksanaan kegiatan magang. Uraian ini bertujuan memberikan gambaran mengenai konteks kelembagaan yang melatarbelakangi perancangan UI/UX website LPPM Institut Teknologi PLN.
 #parbreak()
 #v(1.5pt)
 === Struktur Organisasi Institut Teknologi PLN
@@ -181,6 +181,18 @@ Institut Teknologi PLN merupakan perguruan tinggi yang dipimpin oleh Rektor dan 
 #figure(
 	caption:  "Struktur Organisasi Institut Teknologi PLN",
 	kFigPlaceholder("struktur organisasi institusi (bagian terkait LPPM)"),
+)
+#parbreak()
+#v(1.5pt)
+=== Struktur Organisasi Unit Kerja BPAK
+#v(4pt)
+Bagian Pengembangan Akademik (BPAK) merupakan unit di lingkungan Institut Teknologi PLN yang mengoordinasikan kebutuhan akademik program studi, pengelolaan dokumen akademik, penyusunan kalender akademik, serta pengelolaan portal akademik. Lingkup kebutuhan BPAK inilah yang menjadi latar belakang penugasan perancangan UI/UX website LPPM dalam kegiatan magang ini.
+#parbreak()
+Unit BPAK dipimpin oleh seorang Manager BPAK. Dalam menjalankan fungsi operasional sehari-hari, unit ini didukung oleh Deputi Manager Pengembangan Kurikulum dan Deputi Manager Sistem Pembelajaran. Pembimbing Lapangan bagi kegiatan magang ini berada di bawah koordinasi bagian sistem pembelajaran, sebagaimana ditunjukkan pada gambar berikut.
+#parbreak()
+#figure(
+	caption:  "Struktur Organisasi Bagian Pengembangan Akademik (BPAK) Institut Teknologi PLN",
+	align(center, image("../../assets/images/bpak-struktur-organisasi.jpeg", width: 13cm)),
 )
 #parbreak()
 #v(1.5pt)

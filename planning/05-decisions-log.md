@@ -37,6 +37,9 @@
 | D-27 | 28 Nov 2026 | **Prototipe interaktif tidak diklaim**; FigCraft tidak membawa interaction | Audit node: 0 `interactions` pada seluruh frame | Bocaan 10 baris diganti “penyusunan alur navigasi” | `DECIDED` |
 | D-28 | 28 Nov 2026 | 7 layar FigCraft **diekspor** sebagai gambar dan dipotong menjadi 18 bagian | Layar panjang 1304×3900–6600 px; potong menjaga keterbacaan | `scripts/slice_design_screens.py` + `assets/images/lppm-*.png` (gitignored) | `DECIDED` |
 | D-29 | 28 Nov 2026 | Nama layar ke-6/7 dipisah sesuai artefak | Grup “Detail” berisi 2 frame berbeda | “Detail Repositori & Open Access Viewer” + “Direktori Riset & Pengabdian” | `DECIDED` |
+| D-30 | 28 Nov 2026 | Bagan struktur BPAK dari `out/example_report` **dipakai**, sisanya tidak | Laporan contoh (mahasiswa lain) hanya sah sebagai acuan format; satu-satunya materi institusional di dalamnya adalah bagan + deskripsi unit BPAK — unit tempat magang kita (D-16) | Gambar 2.5 terisi dari `assets/images/bpak-struktur-organisasi.jpeg`; status bukti `SUPPORTED` (sumber sekunder, bukan dokumen resmi) | `DECIDED` |
+| D-31 | 28 Nov 2026 | 5 gambar lain di `out/example_report` **ditolak** | `image3.jpg` (bagan alir CMS), `image4.jpeg` (UML), `image5.jpeg` (arsitektur), `image6/image7.jpeg` (ERD) adalah artefak proyek CMS mahasiswa lain, bukan proyek magang ini | Tidak dipakai;encegahin klaim CMS yang sudah dihapus di D-18 | `DECIDED` |
+| D-32 | 28 Nov 2026 | Foto dan nama tiga staf BPAK tetap ada di bagan | Bagan bersifat institusional dan mencerminkan unit tempat magang; nama “Dody” sudah ada di lembar pengesahan | Ditandai untuk konfirmasi pengguna; bila pembimbing ingin disamarkan, bagan bisa diproses ulang | `DECIDED` (menunggu konfirmasi) |
 
 ## 2. Keputusan yang menunggu (belum boleh dianggap final)
 

@@ -222,6 +222,10 @@ Jika sumber (3) bertentangan dengan (1), yang menang adalah (1), kecuali ada dok
 | GT-D-09 | Gambar desain: 18 bagian potongan dari 7 tangkapan layar asli (7 layar tanpa grup), 18 halaman figure baru di Bab IV | `scripts/slice_design_screens.py`; PDF | `VERIFIED` |
 | GT-D-10 | Gambar buatan sendiri: sitemap, design system, alur navigasi, kedudukan mahasiswa, tahapan — semuanya dari data artefak/teks laporan | file `assets/images/lppm-*.png`; PDF hlm. 29, 32, 40, 43, 47, 66 | `VERIFIED` (sebagai gambar turunan) |
 | GT-N-39 | Placeholder tersisa **6** dan semuanya tanpa bukti di repo: portofolio LPPM (2), struktur organisasi (2), _user persona_, _wireframe_ Beranda, hasil peninjauan | PDF; `04-open-questions.md` | `BLOCKED` |
+| GT-D-11 | Bagan struktur BPAK: Manager BPAK, Deputi Manager Pengembangan Kurikulum, Deputi Manager Sistem Pembelajaran | `out/example_report/word/media/image2.jpeg`, identik dengan `assets/images/structure-organization.jpeg` dan `bpak-struktur-organisasi.jpeg` (SHA256 `943E1C28…`) | `SUPPORTED` — sumber sekunder, bukan dokumen resmi BPAK |
+| GT-D-12 | Teks unit BPAK di Bab II 2.3.2 (keempat pilar kerja) dirangkum dari paragraf 223–227 laporan contoh, ditulis ulang dengan kalimat sendiri | `.temp/example_paras.txt`; `006-bab_2.typ` | `SUPPORTED` |
+| GT-N-41 | Artefak proyek CMS mahasiswa lain (bagan alir, UML, arsitektur, 2×ERD) **tidak** dipakai di laporan ini | `out/example_report/word/media/image3–image7` | `DECIDED` lihat D-31 |
+| GT-N-42 | Isi laporan contoh lain (teks naratif) tidak disalin ke laporan ini | `.temp/example_paras.txt` hanya dibaca untuk acuan format | `DECIDED` |
 | GT-N-40 | Klaim “_wireframe_ dibuat untuk setiap halaman” belum punya artefak di repo | Tidak ada file _wireframe_ di `assets/`/`data/` | `ASSUMPTION` — perlu artefak atau revisi kalimat |
 
 ## 13. Klaim yang masih perlu bukti (lanjutan)
