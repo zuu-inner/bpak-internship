@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paper-fetcher"
+version = "0.1.0"
+description = "Extensible and scalable paper fetcher."
+requires-python = ">=3.11"
+dependencies = [
+    "urllib3>=2.0.0",
+    "python-dotenv>=0.19.0",
+]
+
+[project.scripts]
+paper-fetcher = "PaperFetcher.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -6,7 +6,7 @@ from shutil import copyfile
 CWD = Path.cwd()
 COPY_IMAGE_DIR = CWD / 'assets' / 'images'
 
-def unpack_docx(filepath: Path) -> Optional[Path]:
+def extract_docx(filepath: Path) -> Optional[Path]:
     outpath = CWD / 'out' / filepath.stem
     with ZipFile(filepath, 'r') as zip_file:
         zip_file.extractall(outpath)
@@ -17,7 +17,7 @@ def image_only(path: Path) -> bool:
     return path.suffix.lower() in {'.png', '.jpg', '.jpeg', '.svg', '.jfif'}
 
 def main() -> None:
-    outpath = unpack_docx(CWD / '.temp' / 'example_report.docx')
+    outpath = extract_docx(CWD / '.temp' / 'example_report.docx')
     if outpath is None: return
     
     COPY_IMAGE_DIR.mkdir(parents=True, exist_ok=True)
